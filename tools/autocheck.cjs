@@ -7,11 +7,11 @@ const srv = http.createServer((q, s) => { let p = decodeURIComponent(q.url.split
 (async () => {
   fs.copyFileSync(path.join(root, 'index.html'), path.join(root, 'test.html'));
   const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }); const pg = await b.newPage();
-  pg.on('pageerror', (e) => console.log('PAGE ERROR', e.message));
+  pg.on('pageerror', (e) => console.log('PAGE ERROR', e.message)); pg.on('console', (m) => { if (m.text().startsWith('DBG')) console.log(m.text()); });
   await pg.route('**/cdn.jsdelivr.net/**', (r) => { const u = r.request().url(); const map = { 'three.min.js': 'three-0.159.0/package/build/three.min.js', 'mp4-muxer.js': 'mp4-muxer-5.1.3/package/build/mp4-muxer.js', 'webm-muxer.js': 'webm-muxer-5.0.3/package/build/webm-muxer.js' }; const k = Object.keys(map).find((k) => u.endsWith(k)); r.fulfill({ status: 200, contentType: 'text/javascript', body: fs.readFileSync(path.join(V, map[k])) }); });
   await pg.route('**/fonts.googleapis.com/**', (r) => r.fulfill({ status: 200, contentType: 'text/css', body: '' }));
   await pg.goto(`http://localhost:${srv.address().port}/`); await pg.waitForFunction(() => window.ready, null, { timeout: 180000 });
-  const res = await pg.evaluate(async (step) => {
+  const res = await pg.evaluate(async ([step, DBG]) => {
     await document.fonts.ready; const W = 1080, H = 1920, S = STORY, FPS = S.FPS; const g = document.createElement('canvas').getContext('2d');
     const cam = new THREE.PerspectiveCamera(40, W / H, 0.05, 800); const scene = ENGINE.scene; const issues = [];
     const vis = (o) => { while (o) { if (!o.visible) return false; o = o.parent; } return true; };
@@ -19,7 +19,7 @@ const srv = http.createServer((q, s) => { let p = decodeURIComponent(q.url.split
     const box3 = new THREE.Box3(); let still = 0, prev = null, gusOff = 0;
     for (let f = 0; f < S.TOTAL; f += step) { const t = f / FPS; const ck = S.checkAt(g, t, W, H); S.state(t); scene.updateMatrixWorld(true); const c = ck.cam; const whip = c.whip && (Math.abs(c.whip[0]) + Math.abs(c.whip[1]) > 0.005); if (whip) { prev = c; continue; }
       cam.fov = c.fov; cam.aspect = W / H; cam.updateProjectionMatrix(); cam.position.set(...c.pos); cam.up.set(0, 1, 0); cam.lookAt(...c.look); cam.rotateZ((c.roll || 0) * Math.PI / 180); cam.updateMatrixWorld();
-      if (ck.cap) for (const fc of ck.faces) { const a = ck.cap.box, bx = fc.box; const ox = Math.max(0, Math.min(a[2], bx[2]) - Math.max(a[0], bx[0])), oy = Math.max(0, Math.min(a[3], bx[3]) - Math.max(a[1], bx[1])); if (ox * oy > 0.05 * (bx[2] - bx[0]) * (bx[3] - bx[1])) issues.push({ f, kind: 'caption covers face', who: fc.id }); }
+      if (ck.cap) for (const fc of ck.faces) { const a = ck.cap.box, bx = fc.box; const ox = Math.max(0, Math.min(a[2], bx[2]) - Math.max(a[0], bx[0])), oy = Math.max(0, Math.min(a[3], bx[3]) - Math.max(a[1], bx[1])); if (ox * oy > 0.05 * (bx[2] - bx[0]) * (bx[3] - bx[1])) issues.push({ f, kind: 'caption covers face', who: fc.id }); if (typeof DBG !== 'undefined' && DBG) console.log('DBG', f, ck.cap.txt, JSON.stringify(a.map(Math.round)), JSON.stringify(bx.map(Math.round)), JSON.stringify(ck.faces.map((q) => [q.id, q.box.map(Math.round)]))); }
       for (const a of S.actors(t)) { const id = a.key.match(/^[a-z0-9]+/)[0], s = a.s, hc = (id === 'gus' ? 1.27 : 1.4) * s; const pts = [[0, 0], [0, hc + 0.36 * s], [-0.38 * s, hc * 0.6], [0.38 * s, hc * 0.6]].map(([dx, dy]) => new THREE.Vector3(a.x + dx, a.y + dy, a.z).project(cam));
         if (pts.some((p) => p.z > 1)) continue; const xs = pts.map((p) => (p.x * 0.5 + 0.5) * W), ys = pts.map((p) => (0.5 - p.y * 0.5) * H); const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
         const iw = Math.max(0, Math.min(x1, W) - Math.max(x0, 0)), ih = Math.max(0, Math.min(y1, H) - Math.max(y0, 0)), frac = (iw * ih) / Math.max(1, (x1 - x0) * (y1 - y0));
@@ -31,7 +31,7 @@ const srv = http.createServer((q, s) => { let p = decodeURIComponent(q.url.split
       if (prev) { const d = Math.hypot(c.pos[0] - prev.pos[0], c.pos[1] - prev.pos[1], c.pos[2] - prev.pos[2]) + Math.hypot(c.look[0] - prev.look[0], c.look[1] - prev.look[1], c.look[2] - prev.look[2]); still = d < 0.0015 * step ? still + step : 0; if (still === Math.round(1.5 * FPS)) issues.push({ f, kind: 'camera static 1.5 s' }); }
       prev = c; }
     return { issues, TOTAL: S.TOTAL, FPS };
-  }, step);
+  }, [step, !!process.env.DBG]);
   fs.unlinkSync(path.join(root, 'test.html'));
   let groups = []; for (const it of res.issues) { const last = groups[groups.length - 1], tag = it.kind + '|' + (it.who || ''); if (last && last.tag === tag && it.f - last.f1 <= step * 3) last.f1 = it.f; else groups.push({ tag, kind: it.kind, who: it.who || '', f0: it.f, f1: it.f, extra: it.size || it.frac || '' }); }
   groups = groups.filter((g) => g.kind !== 'character cut off' || g.f1 - g.f0 >= 3 * step);   // 1-2 frame cut-offs are mid-transition
