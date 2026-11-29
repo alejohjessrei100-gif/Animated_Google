@@ -60,16 +60,16 @@ window.STORY = (() => {
     { t: 8.4, whipIn: false, ein: 0.7, pos: [2.3, 1.3, 4.2], look: [2.4, 1.05, -1], fov: 50, drift: [-0.2, 0.2, 0.4] },                        // they pop
     { t: 9.3, whipIn: false, ein: 0.8, pos: [1.9, 1.3, 4.2], look: [2, 1.05, -0.8], fov: 48, drift: [0.1, 0.05, -0.3], roll: -1.5 },           // your first microwave test
     { t: 11.2, whipIn: false, reveal: true, ein: 0.9, pos: [2.4, 1.3, 5], look: [2.5, 1.05, -1], fov: 48, drift: [0.3, 0.05, -0.4] },                      // an egg explodes
-    { t: 13.6, whipIn: false, reveal: true, ein: 0.9, pos: [6.9, 1.3, 4.5], look: [6.95, 1.05, -1.5], fov: 50, drift: [0.8, 0.1, -0.5] },                       // you build a metal box
-    { t: 16.1, whipIn: false, reveal: true, ein: 0.7, pos: [6.95, 1.3, 5.6], look: [7.0, 1.05, -1.2], fov: 48, drift: [0.0, 0.05, 0.2], roll: 1.5 },           // your first oven
-    { t: 17.6, whipIn: false, ein: 0.9, pos: [3.4, 1.3, 5.3], look: [3.45, 1.05, -1.5], fov: 50, drift: [0.3, 0.2, -0.4] },                       // the tube overheats
-    { t: 18.9, whipIn: false, ein: 0.7, pos: [3.8, 1.3, 4.5], look: [3.9, 1.05, -2], fov: 50, drift: [7.6, 0.1, 0], dlook: [7.6, 0, 0] },     // plumb a water pipe: follow it along the wall
-    { t: 20.75, whipIn: false, reveal: true, ein: 0.8, pos: [12.4, 1.3, 4.4], look: [12.45, 1.05, -1.6], fov: 50, drift: [0.2, 0.1, -0.4] },                    // your Radarange
-    { t: 22.35, whipIn: false, reveal: true, ein: 0.8, pos: [12.2, 1.3, 5], look: [12.25, 1.05, -0.8], fov: 50, drift: [0.5, 0.1, -0.3], roll: -1.5 },        // six feet tall
-    { t: 25.0, whipIn: true, pos: [20.7, 1.3, 4.8], look: [20.8, 1.05, -1], fov: 50, drift: [0.4, 0.05, -0.4] },                               // only ships ... (hard cut on the onset)
-    { t: 25.84, whipIn: false, reveal: true, ein: 0.7, pos: [24.2, 1.3, 4.6], look: [24.3, 1.05, -1.2], fov: 50, drift: [0.3, 0.05, -0.3] },                    // ... and restaurants
+    { t: 13.6, whipIn: false, reveal: true, ein: 0.9, pos: [4.7, 1.3, 4.5], look: [4.75, 1.05, -1.5], fov: 50, drift: [0.8, 0.1, -0.5] },                       // you build a metal box
+    { t: 16.1, whipIn: false, reveal: true, ein: 0.7, pos: [4.6, 1.3, 4.6], look: [4.65, 1.05, -1.2], fov: 48, drift: [0.0, 0.05, 0.2], roll: 1.5 },           // your first oven
+    { t: 17.6, whipIn: false, reveal: true, ein: 0.9, pos: [2.6, 1.3, 5.3], look: [2.65, 1.05, -1.5], fov: 50, drift: [0.3, 0.2, -0.4] },                       // the tube overheats
+    { t: 18.9, whipIn: false, reveal: true, ein: 0.7, pos: [2.6, 1.3, 4.5], look: [2.65, 1.05, -2], fov: 50, drift: [7.2, 0.1, 0], dlook: [7.2, 0, 0] },     // plumb a water pipe: follow it along the wall
+    { t: 20.75, whipIn: false, reveal: true, ein: 0.8, pos: [10, 1.3, 4.4], look: [10.05, 1.05, -1.6], fov: 50, drift: [0.2, 0.1, -0.4] },                    // your Radarange
+    { t: 22.35, whipIn: false, reveal: true, ein: 0.8, pos: [9.8, 1.3, 5], look: [9.85, 1.05, -0.8], fov: 50, drift: [0.5, 0.1, -0.3], roll: -1.5 },        // six feet tall
+    { t: 25.0, whipIn: true, pos: [20.9, 1.3, 4.8], look: [21.0, 1.05, -1], fov: 50, drift: [0.4, 0.05, -0.4] },                               // only ships ... (hard cut on the onset)
+    { t: 25.84, whipIn: false, reveal: true, ein: 0.7, pos: [23.7, 1.3, 5.8], look: [23.75, 1.05, -1.2], fov: 50, drift: [0.3, 0.05, -0.3] },                    // ... and restaurants
     { t: 26.85, whipIn: false, reveal: true, ein: 0.9, pos: [29.4, 1.3, 4], look: [29.5, 1.05, -1.6], fov: 50, drift: [0.5, 0.05, -0.4] },                   // shrink the tube
-    { t: 28.0, whipIn: false, ein: 0.7, pos: [30.9, 1.3, 4.2], look: [31, 1.05, -1.8], fov: 50, drift: [0.2, 0.05, -0.3] },                    // a countertop version
+    { t: 28.0, whipIn: false, reveal: true, ein: 0.7, pos: [30.4, 1.3, 5.2], look: [30.5, 1.05, -1.8], fov: 50, drift: [0.2, 0.05, -0.3] },                    // a countertop version
     { t: 30.3, whipIn: false, reveal: true, ein: 0.8, pos: [31.4, 1.3, 7], look: [31.5, 1.05, -1], fov: 50, drift: [0, 0.05, -0.5], roll: 1.5 },           // people are afraid of invisible waves
     { t: 32.25, whipIn: false, ein: 0.9, noGus: true, pos: [31.6, 1.7, 2.4], look: [31.5, 1.5, -1.9], fov: 50, drift: [0.05, 0.05, -0.3] },     // you flip the design (the door opens)
     { t: 33.7, whipIn: false, ein: 0.7, noGus: true, pos: [31.4, 1.6, 1.8], look: [31.4, 1.5, -1.9], fov: 48, drift: [0, 0.03, -0.2], roll: -1.5 }, // that metal box is not there to hold your lunch
@@ -77,7 +77,7 @@ window.STORY = (() => {
     { t: 37.45, whipIn: false, reveal: true, ein: 0.8, pos: [32, 1.3, 3.4], look: [32.1, 1.05, -1.8], fov: 50, drift: [-0.2, 0.05, -0.4], roll: 1.5 },       // a turntable, a glowing bulb
     { t: 39.4, whipIn: false, ein: 0.7, pos: [31.9, 1.3, 3.5], look: [32, 1.05, -1.9], fov: 48, drift: [0, 0.05, -0.4], roll: -1.5 },          // a popcorn bag that beeps at the wrong time
     { t: 41.7, whipIn: true, pos: [28.4, 2.8, 11.0], look: [30.2, 1.8, -1.5], fov: 50, drift: [0.8, 0.2, -0.8] },                              // Congratulations (hard cut on the onset)
-    { t: 42.9, whipIn: false, ein: 0.9, pos: [30.6, 3.2, 14.5], look: [30.6, 1.8, -1.5], fov: 50, drift: [0.4, 0.2, 0.8] }, // the whole room, back along it
+    { t: 42.9, whipIn: false, ein: 0.9, pos: [30.6, 3.0, 12.2], look: [30.6, 1.8, -1.5], fov: 52, drift: [0.4, 0.2, 0.6] }, // the whole room, back along it
   ];
   K.forEach((k, i) => { k.set = 'dio'; k.t1 = i + 1 < K.length ? K[i + 1].t : END + 0.5; });
   const SHAKES = [[B.pop, 0.03], [B.explodes + 0.5, 0.05], [B.box, 0.03], [B.overheats, 0.03], [B.radarange, 0.05], [B.ships, 0.02], [B.counter, 0.03], [B.flip, 0.03], [B.keep, 0.03], [B.beeps, 0.04], [B.congrats, 0.04]];
@@ -105,75 +105,82 @@ window.STORY = (() => {
   const burst = (bits, t, t0, c, n0, o = {}) => bits.forEach((m, i) => { const r = PAINT.rng(i + n0), u = t - t0, life = o.life || 0.7; if (u < 0 || u > life) { m.position.y = -50; return; } const a = r() * Math.PI * 2, sp = (0.7 + r() * 1.5) * (o.spread || 1); m.position.set(c[0] + Math.cos(a) * sp * u, c[1] + Math.abs(Math.sin(a)) * sp * u * (o.up || 1.4) - (o.g ?? 2.4) * u * u, c[2] + (r() - 0.5) * (o.zs || 0.4) + 0.2); m.scale.setScalar(Math.max(0.01, (o.sc || 1.3) * (1 - u / life))); m.rotation.set(u * 9 + i, u * 5, 0); });
   const popG = (o, t, a, until = 1e9) => { o.visible = t >= a && t < until; if (o.visible) o.scale.setScalar(Math.max(0.001, pop(t, a, 0.3))); };
   const ZB = Wd.ZB, TB = [1.2, 1.0, -1.95];
+  // waypoint paths: [t, x, z] linear segments; a character is walking while it is between two different waypoints
+  const pathAt = (w, t) => { if (t <= w[0][0]) return { x: w[0][1], z: w[0][2], mv: 0 }; for (let i = 0; i < w.length - 1; i++) { const a = w[i], b = w[i + 1]; if (t < b[0]) { const u = (t - a[0]) / Math.max(1e-6, b[0] - a[0]); const dx = b[1] - a[1], dz = b[2] - a[2]; return { x: a[1] + dx * u, z: a[2] + dz * u, mv: (Math.abs(dx) + Math.abs(dz)) > 0.01 ? Math.sign(dx || 1) : 0 }; } } const l = w[w.length - 1]; return { x: l[1], z: l[2], mv: 0 }; };
+  const GUS_WP = [[0, -0.15, -0.1], [4.2, -0.15, -0.1], [5.0, 1.0, -0.35], [6.0, 1.0, -0.35], [6.9, 1.95, -0.35], [11.0, 1.95, -0.35], [11.6, 1.75, -0.35], [13.3, 1.75, -0.35], [14.9, 4.0, -0.3], [17.4, 4.0, -0.3], [18.2, 2.4, -0.3], [18.5, 2.4, -0.3], [21.3, 9.8, 0.35], [24.99, 9.8, 0.35], [25.0, 21.2, 0.3], [25.6, 21.2, 0.3], [26.4, 22.7, 0.5], [26.6, 22.7, 0.5], [29.0, 29.6, -0.3], [30.0, 30.3, -0.3], [30.4, 30.3, -0.3], [31.2, 31.65, 0.3], [32.25, 31.65, 0.3], [33.6, 33.6, -0.3], [36.3, 33.6, -0.3], [37.4, 32.3, -0.35], [41.69, 32.3, -0.35], [41.7, 30.2, 0.1]];
+  const SCI_WP = [[0, 3.9, -0.6], [11.0, 3.9, -0.6], [11.5, 3.0, -0.35], [13.7, 3.0, -0.35], [14.4, 5.4, -0.6], [41.6, 27.9, 0.2]];
+  const CAP_WP = [[0, 20.0, -0.2], [27.0, 20.0, -0.2], [41.6, 28.9, 0.35]], COOK_WP = [[0, 23.6, -1.9], [27.0, 23.6, -1.9], [41.6, 31.4, 0.35]];
   const state = (t) => {
     // the radar tube: glow, waves while it runs, red-hot while overheating
     const hot = ramp(t, B.overheats - 0.2, B.cool) * (1 - ramp(t, 21.0, 22.0)); Wd.tubeGlow.emissiveIntensity = 0.5 + 0.4 * Math.sin(t * 8) * (t > B.but) + 2.0 * hot; Wd.tubeGlow.color.set(hot > 0 ? '#ff6a40' : '#ffb060');
     Wd.waves.forEach((r, i) => { const on = win(t, B.suspect - 0.1, 10.6) || win(t, 12.0, 14.0); const u = ((t * 0.9 + i / 6) % 1); if (!on) { r.position.y = -50; return; } r.position.set(TB[0], TB[1] + 0.5, TB[2]); r.rotation.y = Math.PI / 2; r.scale.set(0.25 + u * 2.4, 0.25 + u * 2.4, 0.25 + u * 2.4); r.material.opacity = 0.7 * (1 - u); });
     // frame 0: chocolate melts and drips from the candy bar in your hand; the puddle grows
     Wd.drips.forEach((m, i) => { const r = PAINT.rng(i + 2), u = ((t + 0.4) * 1.6 + r()) % 1; if (t > 4.4) { m.position.y = -50; return; } m.position.set(0.25 + (r() - 0.5) * 0.12, 1.1 - u * 1.0, -0.3 + (r() - 0.5) * 0.1); m.scale.set(1, 1 + u * 1.4, 1); });
-    { const k = ramp(t, 0.0, B.mess); Wd.puddle.scale.set(0.2 + k * 1.0, 0.03, 0.2 + k * 0.7); Wd.puddle.position.set(0.25, 0.01, -0.25); Wd.puddle.visible = t < 12; }
+    { const k = ramp(t, 0.0, B.mess); Wd.puddle.scale.set(0.2 + k * 1.0, 0.03, 0.2 + k * 0.7); Wd.puddle.position.set(0.25, 0.01, -0.25); Wd.puddle.visible = true; }
+    Wd.wrapper.visible = t >= 4.4; if (Wd.wrapper.visible) { const u = ramp(t, 4.4, 4.7); Wd.wrapper.position.set(0.45, 0.02 + (1 - u) * 0.9 * (1 - u), -0.15); }
     // popcorn: kernels vibrate, then pop into puffs that fly and settle
     Wd.kern.forEach((m, i) => { const a = B.pop - 0.1 + (i % 13) * 0.06 + (i > 12 ? 0.04 : 0); m.visible = t < a; m.position.y = 1.07 + (t > B.tube && t < a ? 0.012 * Math.sin(t * 60 + i) : 0); });
-    Wd.puff.forEach((g, i) => { const r = PAINT.rng(i + 11), a = B.pop - 0.1 + (i % 13) * 0.06 + (i > 12 ? 0.04 : 0), u = t - a; if (u < 0) { g.position.y = -50; return; } const ang = r() * 6.28, sp = 0.8 + r() * 1.8, x0 = 2.45 + r() * 0.5, z0 = -1.8; let y = 1.1 + 2.6 * u - 4.9 * u * u, x = x0 + Math.cos(ang) * sp * Math.min(u, 0.9) * 0.9, z = z0 + Math.abs(Math.sin(ang)) * sp * Math.min(u, 0.9) * 1.2; const rest = 0.05 + (i % 3) * 0.01; if (y < rest) y = rest; g.position.set(x, y, z); g.scale.setScalar(Math.max(0.01, pop(t, a, 0.15) * 1.8)); g.rotation.set(u * 8, u * 5, i); });
+    Wd.puff.forEach((g, i) => { const r = PAINT.rng(i + 11), a = B.pop - 0.1 + (i % 13) * 0.06 + (i > 12 ? 0.04 : 0), u = t - a; if (u < 0) { g.position.y = -50; return; } const ang = r() * 6.28, sp = 0.8 + r() * 1.8, x0 = 2.45 + r() * 0.5, z0 = -1.8; const inTray = i % 2 === 0; let y = 1.1 + (inTray ? 1.5 : 2.6) * u - 4.9 * u * u, x = x0 + Math.cos(ang) * sp * Math.min(u, 0.9) * (inTray ? 0.12 : 0.9), z = z0 + Math.abs(Math.sin(ang)) * sp * Math.min(u, 0.9) * (inTray ? 0.1 : 1.2); let rest = 0.05 + (i % 3) * 0.01; if (inTray) { rest = 1.07 + ((i / 2) % 5) * 0.022; x = 2.45 + ((i * 37) % 10) * 0.05; z = -1.95 + ((i * 13) % 8) * 0.05; if (u > 0.7) { x = x0 - (x0 - x) * 0 + 0; } } if (y < rest) y = rest; g.position.set(x, y, z); g.scale.setScalar(Math.max(0.01, pop(t, a, 0.15) * 1.8)); g.rotation.set(u * 8, u * 5, i); });
     // the egg: shakes harder, then bursts on the coworker
-    { const e = Wd.egg; const k = ramp(t, B.egg, B.explodes + 0.5); e.visible = t < B.explodes + 0.5; e.position.x = 2.0 + (t >= B.egg ? 0.02 * Math.sin(t * 70) * k : 0); e.rotation.z = 0.25 * Math.sin(t * 55) * k * k; Wd.eggBody.scale.set(1 + 0.2 * k, 1.3 + 0.35 * k, 1 + 0.2 * k); }
+    { const e = Wd.egg; const k = ramp(t, B.egg, B.explodes + 0.5); Wd.eggBody.visible = t < B.explodes + 0.5; Wd.shells.visible = t >= B.explodes + 0.5; e.position.x = 2.0 + (t >= B.egg ? 0.02 * Math.sin(t * 70) * k : 0); e.rotation.z = 0.25 * Math.sin(t * 55) * k * k; Wd.eggBody.scale.set(1 + 0.2 * k, 1.3 + 0.35 * k, 1 + 0.2 * k); }
     burst(Wd.yolk, t, B.explodes + 0.5, [2.1, 1.3, -1.4], 70, { spread: 2.6, up: 1.0, g: 3, life: 1.0, sc: 1.4, zs: 1.0 });
-    Wd.splat.visible = t >= B.explodes + 0.7 && t < 15.0; if (Wd.splat.visible) { Wd.splat.position.set(2.85, 1.58, -0.12); Wd.splat.scale.setScalar(Math.max(0.01, pop(t, B.explodes + 0.7, 0.2))); }
+    Wd.splat.visible = t >= B.explodes + 0.7 && t < 16.3; if (Wd.splat.visible) { const sp = pathAt(SCI_WP, t); Wd.splat.position.set(sp.x - 0.15, 1.58, sp.z + 0.23); Wd.splat.scale.setScalar(Math.max(0.01, pop(t, B.explodes + 0.7, 0.2) * (1 - ramp(t, 15.6, 16.2)))); }
     // the metal box (pops on "box"), its cable, glowing window; microwaves bounce inside and cook nothing yet
-    popG(Wd.oven1, t, B.build + 0.3); Wd.oven1.position.y = 1.0 + (1 - eout(ramp(t, B.build + 0.3, B.box))) * 0.6; Wd.cable.visible = t >= B.box + 0.4;
+    { const u = ramp(t, B.build, B.box + 0.2); Wd.oven1.visible = t >= B.build - 0.6; Wd.oven1.position.y = 1.0 + (1 - u * u) * 3.6 + (t > B.box + 0.2 && t < B.box + 0.6 ? Math.abs(Math.sin((t - B.box - 0.2) * 14)) * 0.05 : 0); burst(Wd.sparks.slice(12), t, B.box + 0.2, [4.6, 1.05, -1.4], 150, { spread: 1.8, up: 1.2, life: 0.6, sc: 1.1 }); } Wd.cable.visible = t >= B.box + 0.4;
     Wd.box1Glow.opacity = 0.7 * ramp(t, B.waves - 0.1, B.waves + 0.3) * (t < 17.5 ? 1 : 0.4);
     Wd.rays1.forEach((m, i) => { if (!win(t, B.waves, 17.5)) { m.position.y = -50; return; } const r = PAINT.rng(i + 5), px = 7.4 + (tri((t + i * 0.31) * (1.4 + r())) - 0.5) * 0.7, py = 1.45 + (tri((t + i * 0.17) * (1.1 + r() * 1.2)) - 0.5) * 0.4; const vx = Math.cos((t + i) * 3), vy = Math.sin((t + i) * 2.3); m.position.set(px, py, -1.37); m.scale.set(0.22, 1, 1); m.rotation.z = Math.atan2(vy, vx); });
     // overheating: steam from the tube; the water pipe grows along the wall to the Radarange; water flows
     const steamOn = win(t, B.overheats - 0.1, 21.2); Wd.steam.forEach((m, i) => { const r = PAINT.rng(i + 20), u = ((t * 0.9 + r()) % 1); if (!steamOn || i > 12) { m.position.y = -50; return; } m.position.set(TB[0] + (r() - 0.5) * 0.6 + u * 0.3, 1.6 + u * 1.2, TB[2] + 0.2); const k = (0.3 + u * 1.3) * (t > B.pipe ? 1 - ramp(t, B.pipe, 21.2) : 1); m.scale.set(k, k, 1); m.material.opacity = 0.5 * (1 - u) * k; });
-    { const k = ease(ramp(t, B.plumb, 21.0)); const L = Math.max(0.001, 12.0 * k); Wd.pipeH.visible = k > 0.001; Wd.pipeH.scale.y = L; Wd.pipeH.position.x = L / 2; Wd.pipe.visible = t >= B.plumb - 0.1; Wd.hose.visible = t >= B.radarange - 0.3; }
-    Wd.water.forEach((m, i) => { const u = ((t - B.pipe) * 0.5 + i / 18) % 1; if (!win(t, B.pipe, 27)) { m.position.y = -50; return; } m.position.set(1.2 + u * 12.0, 2.05, ZB + 0.32); });
+    { const gx = pathAt(GUS_WP, t).x; const L = t < B.plumb ? 0.001 : Math.max(0.001, Math.min(9.3, t < 21.3 ? gx - 1.2 + 0.5 : 9.3)); Wd.pipeH.visible = t >= B.plumb; Wd.pipeH.scale.y = L; Wd.pipeH.position.x = L / 2; Wd.pipe.visible = t >= B.plumb - 0.1; Wd.hose.visible = true; }
+    Wd.water.forEach((m, i) => { const u = ((t - B.pipe) * 0.5 + i / 18) % 1; if (!win(t, 21.3, 27)) { m.position.y = -50; return; } m.position.set(1.2 + u * 9.3, 2.05, ZB + 0.32); });
     // the Radarange pops up out of the floor; the glass lights; a height pole shows it is six feet
-    { const rr = Wd.rr; rr.visible = t >= B.radarange - 0.3; const u = ramp(t, B.radarange - 0.3, B.radarange + 0.4), sc = Math.max(0.01, pop(t, B.radarange - 0.3, 0.5)); rr.scale.set(sc, sc, sc); rr.userData.glow && (rr.userData.glow.opacity = t > B.radarange ? 0.5 + 0.2 * Math.sin(t * 9) : 0, rr.userData.glow.emissiveIntensity = 0.8); }
-    Wd.pole.visible = t >= B.six - 0.2 && t < 25.0; if (Wd.pole.visible) Wd.pole.scale.y = Math.max(0.01, eout(ramp(t, B.six - 0.2, B.six + 0.3)));
+    { const rr = Wd.rr, u = ease(ramp(t, B.radarange - 1.0, B.radarange + 0.1)); rr.position.x = lerp(15.5, 10.5, u); rr.visible = true; rr.userData.glow && (rr.userData.glow.opacity = t > B.radarange ? 0.5 + 0.2 * Math.sin(t * 9) : 0, rr.userData.glow.emissiveIntensity = 0.8); burst(Wd.sparks.slice(0, 12), t, B.radarange + 0.05, [10.5, 0.2, -0.9], 160, { spread: 1.4, up: 0.8, life: 0.6, sc: 1.0 }); }
+    Wd.pole.visible = true;
     // ship deck and diner (each with its own small Radarange)
-    popG(Wd.ship, t, B.ships - 0.1); popG(Wd.rrShip, t, B.ships + 0.15); popG(Wd.diner, t, B.rest - 0.1); popG(Wd.rrDiner, t, B.rest + 0.15);
+    Wd.ship.visible = Wd.rrShip.visible = Wd.diner.visible = Wd.rrDiner.visible = true;
     // 1967: the big tube shrinks into a tiny one, then the countertop microwave pops onto the counter with the plate and lunch
-    { const sh = Wd.shrunk; sh.visible = t >= B.shrink - 0.3 && t < B.counter + 0.5; sh.scale.setScalar(t < B.counter - 0.4 ? lerp(4.0, 0.7, ease(ramp(t, B.shrink - 0.2, B.counter - 0.3))) : 0.7); sh.position.y = 1.0 + (t < B.counter - 0.4 ? 0.5 * Math.sin(ramp(t, B.shrink, B.counter - 0.3) * Math.PI) : 0); }
-    popG(Wd.mw, t, B.counter - 0.1); Wd.plate.visible = t >= B.counter + 0.2; Wd.lunch.visible = t >= B.counter + 0.2 && t < B.bag + 0.2;
+    { const sh = Wd.shrunk; sh.visible = t >= B.shrink - 0.3; const u1 = ease(ramp(t, B.shrink - 0.2, B.counter - 0.4)), u2 = ease(ramp(t, B.counter - 0.4, B.counter + 0.5)); sh.scale.setScalar(lerp(4.0, 0.7, u1) * lerp(1, 0.8, u2)); sh.position.set(lerp(30.1, 32.15, u2), lerp(1.1 + 0.5 * Math.sin(u1 * Math.PI), 1.5, u2), lerp(-1.9, -2.1, u2)); sh.rotation.z = u2 * -1.57; }
+    { const mw = Wd.mw; mw.visible = t >= B.counter - 0.7; const u = ramp(t, B.counter - 0.7, B.counter + 0.1); mw.position.y = 0.98 + (1 - u * u) * 3.2 + (t > B.counter + 0.1 && t < B.counter + 0.5 ? Math.abs(Math.sin((t - B.counter - 0.1) * 14)) * 0.04 : 0); }
+    Wd.plate.visible = t >= B.counter + 0.3; Wd.lunch.visible = true; Wd.cbag.visible = t < B.add; Wd.mwBulb.visible = t >= B.bulb; if (Wd.mwBulb.visible) Wd.mwBulb.scale.setScalar(Math.max(0.01, pop(t, B.bulb, 0.25)));
     // you flip the design: the door swings open to show the interior (lit), waves bounce between the metal walls and stay in
-    Wd.mwDoor.rotation.y = -1.75 * ease(ramp(t, B.flip - 0.2, B.flip + 0.5)) * (t < 37.5 ? 1 : 1 - ease(ramp(t, 41.0, 41.5)));
-    Wd.mwLight.opacity = 0.9 * ramp(t, B.flip, B.flip + 0.6) * (t < 41.3 ? 1 : 0); Wd.bulb.intensity = (t >= B.flip ? 1.6 : 0) + 3.0 * ramp(t, B.bulb, B.bulb + 0.3);
-    Wd.rays.forEach((m, i) => { const on = win(t, B.flip + 0.3, 41.3); if (!on) { m.position.y = -50; return; } const r = PAINT.rng(i + 90), W0 = 0.62, H0 = 0.34; const fx = (t + i * 0.37) * (0.9 + r() * 0.9), fy = (t + i * 0.21) * (0.7 + r() * 0.8); const x = 31.6 + (tri(fx) - 0.5) * 2 * (W0 + 0.12), y = 1.52 + (tri(fy) - 0.5) * 2 * H0; const vx = (Math.floor(fx * 2) % 2 ? -1 : 1), vy = (Math.floor(fy * 2) % 2 ? -1 : 1) * 0.7; m.position.set(x, y, -1.95 + (r() - 0.5) * 0.7); m.scale.set(0.2, 1, 1); m.rotation.z = Math.atan2(vy, vx);
+    Wd.mwDoor.rotation.y = -1.75 * ease(ramp(t, B.flip - 0.2, B.flip + 0.5)) * 1;
+    Wd.mwLight.opacity = 0.9 * ramp(t, B.flip, B.flip + 0.6); Wd.bulb.intensity = (t >= B.flip ? 1.6 : 0) + 3.0 * ramp(t, B.bulb, B.bulb + 0.3);
+    Wd.rays.forEach((m, i) => { const on = win(t, B.flip + 0.3, 41.3) || (t >= 41.3 && i < 5); if (!on) { m.position.y = -50; return; } const r = PAINT.rng(i + 90), W0 = 0.62, H0 = 0.34; const fx = (t + i * 0.37) * (0.9 + r() * 0.9), fy = (t + i * 0.21) * (0.7 + r() * 0.8); const x = 31.6 + (tri(fx) - 0.5) * 2 * (W0 + 0.12), y = 1.52 + (tri(fy) - 0.5) * 2 * H0; const vx = (Math.floor(fx * 2) % 2 ? -1 : 1), vy = (Math.floor(fy * 2) % 2 ? -1 : 1) * 0.7; m.position.set(x, y, -1.95 + (r() - 0.5) * 0.7); m.scale.set(0.2, 1, 1); m.rotation.z = Math.atan2(vy, vx);
       m.material.color.set(t > B.keep ? '#ff7a30' : '#ff9a4a'); });
     Wd.sparkS.forEach((m, i) => { if (!win(t, B.keep, 41.3)) { m.position.y = -50; return; } const r = PAINT.rng(i + 120), ph = ((t * 1.3 + r()) % 1); const wallx = i % 2 ? 32.4 : 30.8; m.position.set(wallx + (i % 2 ? -0.02 : 0.02), 1.15 + r() * 0.75, -1.9 + (r() - 0.5) * 0.6); m.scale.setScalar(ph < 0.3 ? 1.6 * (1 - ph / 0.3) + 0.2 : 0.01); });
     // turntable, popcorn bag, beep
-    Wd.plate.rotation.y = win(t, B.turn, 41.3) ? (t - B.turn) * 2.6 : 0; popG(Wd.bag, t, B.bag - 0.1, 41.4); if (Wd.bag.visible) { const k = ramp(t, B.bag, 41.0); Wd.bag.scale.set(0.6 + 1.5 * k, 0.5 + 1.8 * k, 0.6 + 1.2 * k); Wd.bag.position.y = 1.08 + 0.2 * k + (t > B.beeps ? 0.015 * Math.sin(t * 45) : 0); }
-    burst(Wd.puff.slice(0, 18), t, 41.3, [31.4, 1.3, -1.9], 140, { spread: 1.6, up: 1.6, life: 1.4, sc: 1.8 });
+    Wd.plate.rotation.y = win(t, B.turn, 99) ? (t - B.turn) * 2.6 : 0; popG(Wd.bag, t, B.bag - 0.1, 99); if (Wd.bag.visible) { const k = ramp(t, B.bag, 41.0); Wd.bag.scale.set(0.6 + 1.5 * k, 0.5 + 1.8 * k, 0.6 + 1.2 * k); Wd.bag.position.set(31.12, 1.08 + 0.2 * k, -1.95); Wd.bag.position.y = 1.08 + 0.2 * k + (t > B.beeps ? 0.015 * Math.sin(t * 45) : 0); }
+    Wd.bag.visible = Wd.bag.visible && t < 41.3; burst(Wd.puff2, t, 41.3, [31.15, 1.3, -1.9], 140, { spread: 1.6, up: 1.6, life: 1.4, sc: 1.8 });
     Wd.confetti.forEach((m, i) => { const r = PAINT.rng(i + 300), u = t - B.congrats; if (u < 0 || u > 3.6) { m.position.y = -50; return; } m.position.set(24 + r() * 10 + Math.sin(u * 3 + i) * 0.3, 4.2 + r() * 1.0 - u * 1.8, -1 + r() * 2.5); m.rotation.set(u * 7 + i, u * 5, u * 3); m.scale.setScalar(2.4); });
     Wd.sweat.forEach((m, i) => { const r = PAINT.rng(i + 77), u = ((t * 2 + r()) % 1); if (!win(t, B.afraid - 0.3, B.flip)) { m.position.y = -50; return; } const cx = [30.2, 30.95, 32.6][i % 3]; m.position.set(cx + 0.28, 2.1 - u * 0.4, 0.4); m.scale.setScalar(1 - u * 0.5); });
   };
   const tri = (x) => { x = x - Math.floor(x); return x < 0.5 ? x * 2 : 2 - x * 2; };
   // ---------- actors ----------
   const actors = (t) => {
-    const L = [];
-    // GUS
-    if (t < 4.5) L.push(A('gus', t, -0.15, 0, -0.1, { expr: [[0, 'grin'], [B.candy, 'nervous'], [B.melted, 'shock']], R: 'holdUp', propR: t < B.melted ? 'candybar' : null, L: 'hip', lookBase: 0.5, tilt: 4 }));
-    else if (t < 11.2) L.push(A('gus', t, t < 6.0 ? 1.0 : 1.95, 0, -0.35, { expr: [[0, 'think'], [B.hold, 'smirk'], [B.pop, 'shock'], [B.first, 'grin'], [B.test, 'beam']], R: [[0, 'chin'], [B.hold, 'point'], [B.pop, 'up'], [B.first, 'thumb']], L: [[0, 'hip'], [B.pop, 'up'], [B.first, 'hip']], lookBase: 0.6 }));
-    else if (t < 13.6) L.push(A('gus', t, 1.75, 0, -0.35, { expr: [[0, 'smirk'], [B.explodes, 'shock'], [13.0, 'angry']], R: [[0, 'point'], [B.explodes, 'up']], L: 'hip', lookBase: 0.8 }));
-    else if (t < 17.6) L.push(A('gus', t, 6.3, 0, -0.2, { expr: [[0, 'smirk'], [B.box, 'grin'], [B.oven, 'smugsmile']], R: [[0, 'hold'], [B.box, 'point'], [B.oven, 'thumb']], propR: t < B.box ? 'wrench' : null, L: 'hip', lookBase: 0.6 }));
-    else if (t < 20.75) L.push(A('gus', t, t < 19.0 ? 3.6 : lerp(3.6, 11.4, ease(ramp(t, 19.0, 20.6))), 0, -0.25, { expr: [[0, 'nervous'], [B.plumb, 'think'], [B.pipe, 'smirk']], R: [[0, 'mouth'], [B.plumb, 'point']], L: [[0, 'up'], [B.plumb, 'hip']], lookBase: 0.5, walk: t > 19.0 ? t * 1.5 : null, hop: 0 }));
-    else if (t < 25.0) L.push(A('gus', t, 12.0, 0, 0.35, { expr: [[0, 'beam'], [B.six, 'smugsmile'], [B.pounds, 'nervous']], R: [[0, 'thumb'], [B.six, 'point'], [B.pounds, 'mouth']], L: 'hip', lookBase: 0.5 }));
-    else if (t < 25.84) L.push(A('gus', t, 21.2, 0, 0.3, { expr: 'smirk', R: 'holdUp', propR: 'briefcase', L: 'hip', lookBase: -0.5, flip: true }));
-    else if (t < 26.9) L.push(A('gus', t, 24.8, 0, 0.5, { expr: 'smirk', R: 'holdUp', propR: 'briefcase', L: 'hip', lookBase: -0.5, flip: true }));
-    else if (t < 30.3) L.push(A('gus', t, lerp(28.6, 30.3, ease(ramp(t, 26.9, 29.2))), 0, -0.3, { expr: [[0, 'smirk'], [B.counter, 'grin']], R: [[0, 'up'], [B.counter, 'thumb']], L: 'hip', lookBase: 0.6, walk: t < 28.6 ? t * 1.4 : null }));
-    else if (t < 32.25) L.push(A('gus', t, 31.65, 0, 0.3, { expr: 'nervous', R: 'mouth', L: 'hip', lookBase: -0.2 }));
-    else if (t < 37.45) L.push(A('gus', t, 33.6, 0, -0.3, { expr: [[0, 'sly'], [B.keep, 'beam']], R: [[0, 'chin'], [B.keep, 'thumb']], L: 'hip', lookBase: -0.7, flip: true }));
-    else if (t < 41.74) L.push(A('gus', t, 32.3, 0, -0.35, { expr: [[0, 'grin'], [B.beeps, 'shock'], [B.wrong, 'bored']], R: [[0, 'hold'], [B.beeps, 'up']], propR: t < B.beeps ? 'sandwich' : null, L: 'hip', lookBase: -0.6, flip: true }));
-    else L.push(A('gus', t, 30.2, 0, 0.1, { expr: [[0, 'beam'], [B.bar, 'smugsmile']], R: 'up', L: 'up', lookBase: 0.3, hop: win(t, B.congrats, B.congrats + 0.6) ? Math.abs(Math.sin(t * 9)) * 0.06 : 0 }));
-    // THE COWORKER (egg) and the lab coat who watches
-    if (win(t, 11.2, 14.0)) L.push(A('sci', t, 3.0, 0, -0.35, { pop: t < 11.6 ? 11.2 : null, expr: [[0, 'think'], [B.explodes + 0.4, 'shock'], [B.face, 'angry']], R: 'chin', L: 'hip', flip: true, lookBase: -0.4, tilt: t < B.explodes + 0.5 ? -8 : 4 }));
-    // CAPTAIN and COOK
-    if (win(t, 24.95, 25.84)) L.push(A('captain', t, 20.0, 0, -0.2, { pop: B.ships - 0.1, expr: [[0, 'stern'], [B.afford, 'smirk']], R: 'holdUp', L: 'hip', lookBase: 0.5 }));
-    if (win(t, 25.84, 26.9)) L.push(A('cook', t, 23.6, 0, -1.9, { pop: B.rest - 0.1, expr: 'grin', R: 'holdUp', propR: 'coffee', L: 'hip', lookBase: 0.6, flip: true }));
-    // AFRAID: a family around the kitchen
-    if (win(t, 30.3, 32.25)) [['mom', 30.2], ['dad', 30.95], ['kid', 32.6]].forEach(([id, x], i) => L.push(A(id, t, x, 0, 0.35, { pop: i ? B.afraid - 0.4 + i * 0.1 : null, expr: [[0, 'nervous'], [B.invisible, 'shock']], R: 'up', L: 'up', flip: i === 2, lookBase: i === 2 ? -0.7 : 0.7, hop: Math.abs(Math.sin(t * 9 + i * 2)) * 0.05, s: id === 'kid' ? 1.15 : null })));
-    // FINALE: the room gathers
-    if (t >= 41.74) [['sci', 27.9, 0.2], ['captain', 28.9, 0.35], ['cook', 31.4, 0.35], ['mom', 32.4, 0.15], ['dad', 33.1, 0.3], ['kid', 33.7, 0.1]].forEach(([id, x, z], i) => L.push(A(id, t, x, 0, z, { pop: B.congrats - 0.2 + i * 0.1, expr: i % 2 ? 'laugh' : 'beam', R: 'up', L: 'up', hop: Math.abs(Math.sin(t * 8 + i)) * 0.06, flip: x > 31, lookBase: 0.2 })));
+    const L = []; const G = pathAt(GUS_WP, t), gf = G.mv < 0;
+    const gw = G.mv ? { walk: t * 1.7 } : {};
+    // GUS: one continuous path through the room (walks between stations; he only 'jumps' across the two hard cuts)
+    let go = {};
+    if (t < 4.2) go = { expr: [[0, 'grin'], [B.candy, 'nervous'], [B.melted, 'shock']], R: 'holdUp', propR: t < 4.4 ? 'candybar' : null, L: 'hip', lookBase: 0.5, tilt: 4 };
+    else if (t < 11.2) go = { expr: [[0, 'think'], [B.hold, 'smirk'], [B.pop, 'shock'], [B.first, 'grin'], [B.test, 'beam']], R: [[0, 'chin'], [B.hold, 'point'], [B.pop, 'up'], [B.first, 'thumb']], L: [[0, 'hip'], [B.pop, 'up'], [B.first, 'hip']], lookBase: 0.6 };
+    else if (t < 14.9) go = { expr: [[0, 'smirk'], [B.explodes, 'shock'], [13.0, 'angry'], [14.0, 'smirk']], R: [[0, 'point'], [B.explodes, 'up'], [13.4, 'hold']], propR: t >= 13.4 ? 'wrench' : null, L: 'hip', lookBase: 0.8 };
+    else if (t < 17.4) go = { expr: [[0, 'smirk'], [B.box, 'grin'], [B.oven, 'smugsmile']], R: [[0, 'hold'], [B.box, 'point'], [B.oven, 'thumb']], propR: t < B.oven ? 'wrench' : null, L: 'hip', lookBase: 0.6 };
+    else if (t < 21.3) go = { expr: [[0, 'nervous'], [B.plumb, 'think'], [B.pipe, 'smirk']], R: [[0, 'mouth'], [B.plumb, 'point']], L: [[0, 'up'], [B.plumb, 'hip']], lookBase: 0.5 };
+    else if (t < 25.0) go = { expr: [[0, 'beam'], [B.six, 'smugsmile'], [B.pounds, 'nervous']], R: [[0, 'thumb'], [B.six, 'point'], [B.pounds, 'mouth']], L: 'hip', lookBase: 0.5 };
+    else if (t < 26.4) go = { expr: 'smirk', R: 'thumb', L: 'hip', lookBase: -0.5 };
+    else if (t < 29.0) go = { expr: [[0, 'smirk'], [B.counter, 'grin']], R: [[0, 'up'], [B.counter, 'thumb']], L: 'hip', lookBase: 0.6 };
+    else if (t < 31.2) go = { expr: [[0, 'grin'], [B.afraid, 'nervous']], R: [[0, 'thumb'], [B.afraid, 'mouth']], L: 'hip', lookBase: -0.2 };
+    else if (t < 37.4) go = { expr: [[0, 'nervous'], [32.7, 'sly'], [B.keep, 'beam']], R: [[0, 'mouth'], [32.7, 'chin'], [B.keep, 'thumb']], L: 'hip', lookBase: -0.7 };
+    else if (t < 41.7) go = { expr: [[0, 'grin'], [B.beeps, 'shock'], [B.wrong, 'bored']], R: [[0, 'hold'], [B.beeps, 'up']], propR: t < 39.4 ? 'popbag' : null, L: 'hip', lookBase: -0.6 };
+    else go = { expr: [[0, 'beam'], [B.bar, 'smugsmile']], R: 'up', L: 'up', lookBase: 0.3, hop: win(t, B.congrats, B.congrats + 0.6) ? Math.abs(Math.sin(t * 9)) * 0.06 : 0 };
+    L.push(A('gus', t, G.x, 0, G.z, { ...go, ...gw, flip: go.flip ?? (gf ? true : (t >= 25.84 && t < 26.4 ? false : t >= 32.25 && t < 41.7 ? true : false)) }));
+    // THE COWORKER: watches the radar, leans over the egg, wipes his face and walks off toward the kitchen
+    { const p = pathAt(SCI_WP, t); L.push(A('sci', t, p.x, 0, p.z, { expr: [[0, 'think'], [10.9, 'grin'], [B.explodes + 0.4, 'shock'], [B.face, 'angry'], [15.5, 'bored'], [41.74, 'laugh']], R: t >= 41.74 ? 'up' : [[0, 'chin'], [B.explodes + 0.5, 'up'], [14.6, 'mouth']], L: t >= 41.74 ? 'up' : 'hip', flip: p.mv < 0 || t < 11.0 || (t >= 13.7 && t < 14.4 ? false : t < 13.7), lookBase: -0.4, walk: p.mv ? t * 1.4 : null, tilt: win(t, 11.5, B.explodes + 0.5) ? -8 : 3 })); }
+    // THE SHIP CAPTAIN and THE DINER COOK stay at their stations, then drift to the kitchen
+    { const p = pathAt(CAP_WP, t); L.push(A('captain', t, p.x, 0, p.z, { expr: [[0, 'stern'], [B.afford, 'smirk'], [41.74, 'laugh']], R: t >= 41.74 ? 'up' : 'holdUp', L: t >= 41.74 ? 'up' : 'hip', flip: p.mv < 0 ? true : p.mv > 0 ? false : t < 41, lookBase: 0.5, walk: p.mv ? t * 1.2 : null })); }
+    { const p = pathAt(COOK_WP, t); L.push(A('cook', t, p.x, 0, p.z, { expr: [[0, 'grin'], [41.74, 'beam']], R: t >= 41.74 ? 'up' : 'holdUp', propR: t >= 41.74 || p.mv ? null : 'coffee', L: t >= 41.74 ? 'up' : 'hip', flip: p.mv < 0 ? true : t < 41, lookBase: 0.6, walk: p.mv ? t * 1.2 : null })); }
+    // THE FAMILY waits beside the kitchen, steps up to watch (afraid of the invisible waves), then backs away again; cheering at the end
+    [['mom', [[0, 28.4, 0.4], [28.9, 28.4, 0.4], [29.8, 30.2, 0.35], [32.6, 30.2, 0.35], [33.6, 28.4, 0.4], [41.69, 28.4, 0.4], [41.7, 32.4, 0.15]]], ['dad', [[0, 27.6, 0.4], [28.2, 27.6, 0.4], [29.8, 30.95, 0.35], [32.6, 30.95, 0.35], [34.0, 27.6, 0.4], [41.69, 27.6, 0.4], [41.7, 33.1, 0.3]]], ['kid', [[0, 36.0, 0.4], [28.4, 36.0, 0.4], [29.8, 32.6, 0.35], [32.6, 32.6, 0.35], [34.0, 36.0, 0.4], [41.69, 36.0, 0.4], [41.7, 33.7, 0.1]]]].forEach(([id, wp], i) => { const p = pathAt(wp, t), afraid = win(t, 30.3, 32.7), fin = t >= 41.74; L.push(A(id, t, p.x, 0, p.z, { expr: fin ? 'laugh' : afraid ? (t < B.invisible ? 'nervous' : 'shock') : p.mv ? 'smile' : 'grin', R: fin || afraid ? 'up' : 'hang', L: fin || afraid ? 'up' : 'hip', flip: p.mv ? p.mv < 0 : i === 2, lookBase: i === 2 ? -0.7 : 0.7, walk: p.mv ? t * 1.5 : null, hop: afraid || fin ? Math.abs(Math.sin(t * 9 + i * 2)) * 0.05 : 0, s: id === 'kid' ? 1.15 : null })); });
     return L;
   };
 

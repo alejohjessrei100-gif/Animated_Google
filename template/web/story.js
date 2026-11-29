@@ -75,6 +75,8 @@ window.STORY = (() => {
   const dofAt = (C) => { const d = Math.hypot(C.pos[0] - C.look[0], C.pos[1] - C.look[1], C.pos[2] - C.look[2]); return { focus: d, cinf: d < 1.2 ? 10 : d > 7 ? 3 : 6 }; };
 
   // ---------- world state (animate set pieces per beat here) ----------
+  // waypoint paths: [t, x, z] linear segments; walking while between two different waypoints. Characters ALWAYS move along a path (never pop or teleport).
+  const pathAt = (w, t) => { if (t <= w[0][0]) return { x: w[0][1], z: w[0][2], mv: 0 }; for (let i = 0; i < w.length - 1; i++) { const a = w[i], b = w[i + 1]; if (t < b[0]) { const u = (t - a[0]) / Math.max(1e-6, b[0] - a[0]); const dx = b[1] - a[1], dz = b[2] - a[2]; return { x: a[1] + dx * u, z: a[2] + dz * u, mv: (Math.abs(dx) + Math.abs(dz)) > 0.01 ? Math.sign(dx || 1) : 0 }; } } const l = w[w.length - 1]; return { x: l[1], z: l[2], mv: 0 }; };
   const state = (t) => {};
   // ---------- actors ----------
   const actors = (t) => [A('gus', t, -0.6, 0, 0.9, { expr: [[0, 'grin'], [B.town, 'laugh']], R: [[0, 'thumb'], [B.town, 'up']], L: 'hip', lookBase: 0.4 }), A('steve', t, 0.7, 0, 0.9, { expr: 'smugsmile', R: 'wave', L: 'hip', flip: true, lookBase: -0.4 })];
