@@ -19,7 +19,7 @@ window.WORLD = (() => {
   S.houseRow([[-17, 3.0], [-13.7, 2.9], [-10.4, 3.1], [10.4, 3.0], [13.7, 2.9], [17, 3.1], [20.3, 2.8], [-20.3, 2.9]], -11, 5);
   S.houseRow([[-15.4, 3.0], [-12.0, 2.8], [-8.6, 3.1], [-5.2, 2.9], [-1.8, 3.0], [1.6, 2.8], [5.0, 3.1], [8.4, 2.9], [11.8, 3.0], [15.2, 2.8]], -18, 40, 1.2); S.smoke();
   for (let k = 0; k < 14; k++) { const x = -22 + k * 3.4; if (Math.abs(x) < 6.5) continue; S.tree(x, -7.5 - (k % 2) * 1.2, scene); }
-  for (let k = 0; k < 3; k++) { const z = TZ + 4 + k * 2.4; for (const s of [-1, 1]) S.tree(s * (5.2 + (k % 2) * 0.3), z, scene); }
+  
   // the street in front (cobbles, lamps, fence, bench), on a group
   Wd.front = group(0, 0, 0); S.street(Wd.front, 4.2, { gaps: [[-2.2, 2.2]] });
 
@@ -56,7 +56,7 @@ window.WORLD = (() => {
   // the radio antenna (pops on "antenna") + its broadcast rings
   Wd.antenna = group(0, HT + 1.2, 0, Wd.tower); { const A = Wd.antenna; add(cyl(0.035, 0.06, 2.4, 8), '#3b3f4a', 0, 1.2, 0, A); for (let k = 0; k < 4; k++) add(box(0.6 - k * 0.12, 0.03, 0.03), '#3b3f4a', 0, 0.5 + k * 0.5, 0, A); const tm = toon({ color: '#ff5050', emissive: '#ff3030', emissiveIntensity: 2 }); tm.userData.bloomK = 0.8; Wd.antTip = add(sph(0.09, 10, 8), tm, 0, 2.45, 0, A, { cast: false }); }
   Wd.waves = []; const wm = new THREE.MeshBasicMaterial({ color: '#9fe0ff', transparent: true, opacity: 0.8, depthWrite: false, side: THREE.DoubleSide, toneMapped: false }); wm.userData.bloomK = 0.6;
-  for (let i = 0; i < 4; i++) { const r = add(new THREE.TorusGeometry(1, 0.03, 6, 48), wm.clone(), 0, -50, 0, scene, { cast: false, noink: true }); r.material.userData.bloomK = 0.6; Wd.waves.push(r); }
+  for (let i = 0; i < 4; i++) { const r = add(new THREE.TorusGeometry(1, 0.03, 6, 48), wm.clone(), 0, -50, 0, scene, { cast: false, noink: true }); r.material.userData.bloomK = 0; Wd.waves.push(r); }
   // rust patches (eaten away by the painters' sweep)
   Wd.rust = []; { const r = PAINT.rng(8); for (let i = 0; i < 46; i++) { const y = 0.4 + r() * 12, w = W(y), side = Math.floor(r() * 4), u = (r() - 0.5) * 1.6 * w; const ry = side * Math.PI / 2; const x = Math.cos(ry) * u + Math.sin(ry) * (w + 0.06), z = -Math.sin(ry) * u + Math.cos(ry) * (w + 0.06);
     const m = add(sph(0.12 + r() * 0.16, 8, 6), toon({ color: ['#c86a2a', '#b0552a', '#d8823a'][i % 3], roughness: 1 }), x, y, z, Wd.tower, { cast: false }); m.scale.set(1.3, 1, 0.35); m.rotation.y = ry; m.userData.y = y; Wd.rust.push(m); } }

@@ -73,7 +73,7 @@ window.STORY = (() => {
     { t: 23.24, pos: [0.0, 3.0, 12.6], look: [0.0, 1.4, -0.5], fov: 50, drift: [0, 0.2, -1.0] },                                 // millions of visitors
     { t: 25.48, pos: [-0.6, 1.8, 7.6], look: [-1.6, 2.4, -0.8], fov: 48, drift: [0.2, 1.2, -0.4], dlook: [0.2, 1.2, 0] },        // install elevators
     { t: 26.9, pos: [-2.2, 1.45, 3.9], look: [-2.5, 1.2, 0.2], fov: 46, drift: [0.05, 0.02, -0.3] },                             // charge by the floor
-    { t: 27.96, noGus: true, pos: [7.0, 3.2, 13.0], look: [5.4, 2.8, -0.6], fov: 50, drift: [-0.8, 0.1, -0.6] },                             // the city wants to tear it down
+    { t: 27.96, noGus: true, pos: [4.2, 3.2, 13.0], look: [3.6, 2.8, -0.6], fov: 50, drift: [-0.6, 0.1, -0.6] },                             // the city wants to tear it down
     { t: 29.48, pos: [-0.2, 1.45, 4.6], look: [-0.4, 1.2, 0.8], fov: 46, drift: [-0.05, 0.03, -0.3], roll: -1.5 },              // so you flip the whole plan
     { t: 31.4, noGus: true, pos: [2.2, TOPY + 3.4, TZ + 6.6], look: [0.0, TOPY + 2.6, TZ], fov: 48, drift: [-0.4, 0.2, -0.4] },             // that antenna
     { t: 33.58, pos: [0.9, 1.7, 8.2], look: [1.0, 1.3, 0.6], fov: 48, drift: [0.4, 0.05, -0.5] },                                 // it's there to save the tower
@@ -127,7 +127,7 @@ window.STORY = (() => {
     // the antenna + its broadcast rings (and again on "that antenna")
     popG(Wd.antenna, t, B.radio); Wd.antTip.material.emissiveIntensity = 1.4 + Math.sin(t * 10) * 0.8;
     const tip = [0, HT + 1.2 + 2.45, TZ]; const ringsOn = (win(t, 15.6, 18.2) || win(t, 31.5, 35.2));
-    Wd.waves.forEach((r, i) => { const u = ((t * 0.7 + i / 4) % 1); if (!ringsOn) { r.position.y = -50; return; } r.position.set(...tip); r.rotation.x = Math.PI / 2; r.scale.setScalar(0.3 + u * (t > 31 ? 9 : 6)); r.material.opacity = 0.8 * (1 - u); });
+    Wd.waves.forEach((r, i) => { const u = ((t * 0.7 + i / 4) % 1); if (!ringsOn) { r.position.y = -50; return; } r.position.set(...tip); r.rotation.x = Math.PI / 2; r.scale.setScalar(0.3 + u * (t > 31 ? 3.2 : 2.6)); r.material.opacity = 0.55 * (1 - u) * (1 - u); });
     // rust patches, eaten by the painters' band as it rises
     const py = paintY(t); Wd.rust.forEach((m, i) => { m.visible = t >= B.rust - 0.1 + (i % 9) * 0.05 && m.userData.y > py && t < 23.2; if (m.visible) m.scale.set(1.3 * pop(t, B.rust - 0.1 + (i % 9) * 0.05, 0.25), pop(t, B.rust - 0.1 + (i % 9) * 0.05, 0.25), 0.35); });
     { const v = win(t, B.painters - 0.5, 23.2); Wd.scaffold.visible = v; Wd.paintBand.visible = v && py > 0; if (v) { const y = Math.max(0.15, py - 0.6); Wd.scaffold.position.set(0, y, TZ + W(y + 0.6) + 0.25); const w = W(Math.max(0, py)); Wd.paintBand.position.set(0, Math.max(0, py), TZ); Wd.paintBand.scale.set(w * 2 + 0.12, 1, w * 2 + 0.12); } }
