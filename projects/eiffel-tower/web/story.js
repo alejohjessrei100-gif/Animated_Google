@@ -58,30 +58,30 @@ window.STORY = (() => {
   const TZ = Wd.TZ, HT = Wd.HT, TOPY = HT + 0.76;
   const K = [
     { t: 0.0, pos: [-1.4, 1.3, 5.4], look: [-2.4, 1.9, -0.6], fov: 48, drift: [0.3, 0.3, 0.5], roll: -1.5 },                       // bolting, pieces flying in
-    { t: 1.42, noGus: true, pos: [0.4, 2.2, 17.0], look: [0.0, 4.2, -3.0], fov: 50, drift: [0, 4.0, 4.0], dlook: [0, 3.6, 0] },                // the tower climbs
-    { t: 3.6, noGus: true, pos: [0.0, 7.4, 28.0], look: [0.0, 7.6, -3.0], fov: 50, drift: [0.6, 0.2, -1.0] },                                  // you have a tower
-    { t: 4.58, pos: [0.2, 1.5, 7.4], look: [0.3, 1.25, 0.8], fov: 48, drift: [-0.2, 0.05, -0.6] },                               // 300 artists sign a letter
-    { t: 6.74, pos: [0.2, 1.0, 10.0], look: [0.0, 6.5, -3.0], fov: 50, drift: [0, 0.4, -0.5], roll: 2 },                         // a useless black ladder
-    { t: 7.92, noGus: true, pos: [6.0, 4.2, 19.0], look: [0.0, 6.4, -3.0], fov: 50, drift: [-1.4, 0.2, -0.6] },                               // stand up to the wind
-    { t: 10.2, noGus: true, pos: [3.0, 6.2, 4.6], look: [1.0, 6.4, -2.2], fov: 46, drift: [-0.4, 0.4, -0.2], roll: -2 },                      // your lattice tower
-    { t: 11.88, pos: [0.1, 1.5, 6.6], look: [0.2, 1.25, 0.8], fov: 48, drift: [-0.1, 0.05, -0.5] },                              // the permit: 20 years
-    { t: 14.26, pos: [1.8, TOPY + 1.4, TZ + 5.6], look: [0.2, TOPY + 0.9, TZ], fov: 48, drift: [-0.3, 0.2, -0.5] },             // bolt a radio antenna to the top
-    { t: 16.56, noGus: true, pos: [-4.0, 11.5, 22.0], look: [0.0, 10.5, -3.0], fov: 50, drift: [0.8, 0.3, -0.8] },                            // your broadcast tower
-    { t: 18.3, noGus: true, pos: [-1.0, 2.0, 4.2], look: [-2.1, 2.2, -0.6], fov: 46, drift: [-0.2, 0.2, -0.3], roll: 1.5 },                   // the rust eats the iron
-    { t: 19.94, noGus: true, pos: [2.4, 1.6, 6.4], look: [0.6, 1.8, -0.4], fov: 48, drift: [0, 5.6, 0.6], dlook: [0, 5.6, 0] },              // painters repaint it
-    { t: 22.1, noGus: true, pos: [4.5, 7.5, 24.0], look: [0.0, 7.5, -3.0], fov: 50, drift: [-0.8, 0.2, -0.6] },                              // every 7 years
-    { t: 23.24, pos: [0.0, 3.0, 12.6], look: [0.0, 1.4, -0.5], fov: 50, drift: [0, 0.2, -1.0] },                                 // millions of visitors
-    { t: 25.48, pos: [-0.6, 1.8, 7.6], look: [-1.6, 2.4, -0.8], fov: 48, drift: [0.2, 1.2, -0.4], dlook: [0.2, 1.2, 0] },        // install elevators
-    { t: 26.9, pos: [-2.2, 1.45, 3.9], look: [-2.5, 1.2, 0.2], fov: 46, drift: [0.05, 0.02, -0.3] },                             // charge by the floor
-    { t: 27.96, noGus: true, pos: [4.2, 3.2, 13.0], look: [3.6, 2.8, -0.6], fov: 50, drift: [-0.6, 0.1, -0.6] },                             // the city wants to tear it down
-    { t: 29.48, pos: [-0.2, 1.45, 4.6], look: [-0.4, 1.2, 0.8], fov: 46, drift: [-0.05, 0.03, -0.3], roll: -1.5 },              // so you flip the whole plan
-    { t: 31.4, noGus: true, pos: [2.2, TOPY + 3.4, TZ + 6.6], look: [0.0, TOPY + 2.6, TZ], fov: 48, drift: [-0.4, 0.2, -0.4] },             // that antenna
-    { t: 33.58, pos: [0.9, 1.7, 8.2], look: [1.0, 1.3, 0.6], fov: 48, drift: [0.4, 0.05, -0.5] },                                 // it's there to save the tower
-    { t: 35.4, noGus: true, pos: [-4.5, 6.4, 26.0], look: [0.0, 7.4, -3.0], fov: 50, drift: [1.0, 0.2, -0.8] },                                // add a sunset
-    { t: 36.4, noGus: true, pos: [1.6, TOPY + 0.7, TZ + 3.6], look: [0.3, TOPY + 0.35, TZ], fov: 46, drift: [-0.2, 0.05, -0.3] }, // a pigeon who refuses to leave
-    { t: 38.08, pos: [0.3, 1.5, 7.0], look: [0.3, 1.25, 0.9], fov: 48, drift: [-0.1, 0.05, -0.4], roll: 1.5 },                   // a critic who keeps asking
-    { t: 40.6, noGus: true, pos: [0.0, 8.5, 30.0], look: [0.0, 9.0, -3.0], fov: 50, drift: [0, 0.3, -1.2] },                                   // Congratulations
-    { t: 41.56, noGus: true, pos: [1.2, 0.7, 7.4], look: [0.0, 4.8, -2.0], fov: 50, drift: [-0.3, 0.1, -0.6] },                               // the tower that was only supposed to be temporary
+    { t: 1.42, whipIn: false, ein: 0.9, noGus: true, pos: [0.4, 2.2, 17.0], look: [0.0, 4.2, -3.0], fov: 50, drift: [0, 4.0, 4.0], dlook: [0, 3.6, 0] },                // the tower climbs
+    { t: 3.6, whipIn: false, ein: 0.59, noGus: true, pos: [0.0, 7.4, 28.0], look: [0.0, 7.6, -3.0], fov: 50, drift: [0.6, 0.2, -1.0] },                                  // you have a tower
+    { t: 4.58, whipIn: false, ein: 0.9, pos: [0.2, 1.5, 7.4], look: [0.3, 1.25, 0.8], fov: 48, drift: [-0.2, 0.05, -0.6] },                               // 300 artists sign a letter
+    { t: 6.74, whipIn: false, ein: 0.71, pos: [0.2, 1.0, 10.0], look: [0.0, 6.5, -3.0], fov: 50, drift: [0, 0.4, -0.5], roll: 2 },                         // a useless black ladder
+    { t: 7.92, whipIn: false, ein: 0.9, noGus: true, pos: [6.0, 4.2, 19.0], look: [0.0, 6.4, -3.0], fov: 50, drift: [-1.4, 0.2, -0.6] },                               // stand up to the wind
+    { t: 10.2, whipIn: false, ein: 0.9, noGus: true, pos: [3.0, 6.2, 4.6], look: [1.0, 6.4, -2.2], fov: 46, drift: [-0.4, 0.4, -0.2], roll: -2 },                      // your lattice tower
+    { t: 11.88, whipIn: false, ein: 0.9, pos: [0.1, 1.5, 6.6], look: [0.2, 1.25, 0.8], fov: 48, drift: [-0.1, 0.05, -0.5] },                              // the permit: 20 years
+    { t: 14.26, whipIn: true, pos: [1.8, TOPY + 1.4, TZ + 5.6], look: [0.2, TOPY + 0.9, TZ], fov: 48, drift: [-0.3, 0.2, -0.5] },             // bolt a radio antenna to the top
+    { t: 16.56, whipIn: false, ein: 0.9, noGus: true, pos: [-4.0, 11.5, 22.0], look: [0.0, 10.5, -3.0], fov: 50, drift: [0.8, 0.3, -0.8] },                            // your broadcast tower
+    { t: 18.3, whipIn: false, ein: 0.9, noGus: true, pos: [-1.0, 2.0, 4.2], look: [-2.1, 2.2, -0.6], fov: 46, drift: [-0.2, 0.2, -0.3], roll: 1.5 },                   // the rust eats the iron
+    { t: 19.94, whipIn: false, ein: 0.9, noGus: true, pos: [2.4, 1.6, 6.4], look: [0.6, 1.8, -0.4], fov: 48, drift: [0, 5.6, 0.6], dlook: [0, 5.6, 0] },              // painters repaint it
+    { t: 22.1, whipIn: false, ein: 0.68, noGus: true, pos: [4.5, 7.5, 24.0], look: [0.0, 7.5, -3.0], fov: 50, drift: [-0.8, 0.2, -0.6] },                              // every 7 years
+    { t: 23.24, whipIn: false, ein: 0.9, pos: [0.0, 3.0, 12.6], look: [0.0, 1.4, -0.5], fov: 50, drift: [0, 0.2, -1.0] },                                 // millions of visitors
+    { t: 25.48, whipIn: false, ein: 0.85, pos: [-0.6, 1.8, 7.6], look: [-1.6, 2.4, -0.8], fov: 48, drift: [0.2, 1.2, -0.4], dlook: [0.2, 1.2, 0] },        // install elevators
+    { t: 26.9, whipIn: false, ein: 0.64, pos: [-2.2, 1.45, 3.9], look: [-2.5, 1.2, 0.2], fov: 46, drift: [0.05, 0.02, -0.3] },                             // charge by the floor
+    { t: 27.96, whipIn: false, ein: 0.9, noGus: true, pos: [4.2, 3.2, 13.0], look: [3.6, 2.8, -0.6], fov: 50, drift: [-0.6, 0.1, -0.6] },                             // the city wants to tear it down
+    { t: 29.48, whipIn: false, ein: 0.9, pos: [-0.2, 1.45, 4.6], look: [-0.4, 1.2, 0.8], fov: 46, drift: [-0.05, 0.03, -0.3], roll: -1.5 },              // so you flip the whole plan
+    { t: 31.4, whipIn: false, ein: 0.9, noGus: true, pos: [2.2, TOPY + 3.4, TZ + 6.6], look: [0.0, TOPY + 2.6, TZ], fov: 48, drift: [-0.4, 0.2, -0.4] },             // that antenna
+    { t: 33.58, whipIn: false, ein: 0.9, pos: [0.9, 1.7, 8.2], look: [1.0, 1.3, 0.6], fov: 48, drift: [0.4, 0.05, -0.5] },                                 // it's there to save the tower
+    { t: 35.4, whipIn: false, ein: 0.6, noGus: true, reveal: true, pos: [-4.5, 6.4, 26.0], look: [0.0, 7.4, -3.0], fov: 50, drift: [1.0, 0.2, -0.8] },                                // add a sunset
+    { t: 36.4, whipIn: false, ein: 0.9, noGus: true, pos: [1.6, TOPY + 0.7, TZ + 3.6], look: [0.3, TOPY + 0.35, TZ], fov: 46, drift: [-0.2, 0.05, -0.3] }, // a pigeon who refuses to leave
+    { t: 38.08, whipIn: false, ein: 0.9, pos: [0.3, 1.5, 7.0], look: [0.3, 1.25, 0.9], fov: 48, drift: [-0.1, 0.05, -0.4], roll: 1.5 },                   // a critic who keeps asking
+    { t: 40.6, whipIn: true, noGus: true, pos: [0.0, 8.5, 30.0], look: [0.0, 9.0, -3.0], fov: 50, drift: [0, 0.3, -1.2] },                                   // Congratulations
+    { t: 41.56, whipIn: false, ein: 0.9, noGus: true, pos: [1.2, 0.7, 7.4], look: [0.0, 4.8, -2.0], fov: 50, drift: [-0.3, 0.1, -0.6] },                               // the tower that was only supposed to be temporary
   ];
   K.forEach((k, i) => { k.set = 'dio'; k.t1 = i + 1 < K.length ? K[i + 1].t : END + 0.5; });
   const SHAKES = [[B.tower, 0.04], [B.letter, 0.015], [B.black, 0.03], [B.wind, 0.03], [B.permit, 0.015], [B.antenna, 0.03], [B.rust, 0.015], [B.elevators, 0.02], [B.charge, 0.015], [B.tear, 0.04], [29.6, 0.06], [B.save, 0.04], [B.pigeon, 0.01], [B.congrats, 0.03], [41.2, 0.02], [41.8, 0.02]];
