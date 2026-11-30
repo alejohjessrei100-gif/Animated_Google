@@ -1,0 +1,17 @@
+import React from 'react';
+import {Look, Katana, Bow, Tray, Letter} from './rig';
+const base: Look = {name: '', kid: false, skin: '#F2C7A0', hair: '#1E1714', hairStyle: 'topknot', kimono: '#2F4A7A', inner: '#F6F1E6', hakama: '#23324F', obi: '#D6453D', accent: '#D6453D'};
+export const HERO_KID: Look = {...base, name: 'YOU (12)', kid: true, hairStyle: 'spiky', headband: '#D6453D', goldTooth: true};
+export const HERO_BABY: Look = {...base, name: 'YOU (baby)', kid: true, hairStyle: 'spiky', goldTooth: false};
+export const HERO: Look = {...base, name: 'YOU', hairStyle: 'spiky', headband: '#D6453D', goldTooth: true, stubble: true, bandages: true};
+export const DAIGO_KID: Look = {...base, name: 'DAIGO (7)', kid: true, kimono: '#5B3A8C', hakama: '#3A2A5C', obi: '#E5B93A', accent: '#5B3A8C', hairStyle: 'topknot'};
+export const DAIGO: Look = {...base, name: 'DAIGO', kimono: '#5B3A8C', hakama: '#3A2A5C', obi: '#E5B93A', accent: '#5B3A8C', mustache: '#1E1714', goatee: true};
+export const FATHER: Look = {...base, name: 'FATHER', kimono: '#2A3A4A', hakama: '#1F2933', obi: '#E5B93A', accent: '#E5B93A', hair: '#C9CED6', beard: '#C9CED6', mustache: '#C9CED6', skin: '#EBBF98'};
+export const MOM: Look = {...base, name: 'MOM', kimono: '#3FA39A', inner: '#F6F1E6', hakama: '#2D7F78', obi: '#F6F1E6', accent: '#3FA39A', hair: '#5A3B2A', hairStyle: 'bun', apron: true, skin: '#F0C3A0'};
+export const RAIDER: Look = {...base, name: 'RAIDER', kimono: '#2E2A33', inner: '#4A4450', hakama: '#2E2A33', obi: '#8A2A2A', accent: '#2E2A33', hairStyle: 'spiky', mask: true};
+export const BANDIT: Look = {...base, name: 'BANDIT', kimono: '#8A3A2A', inner: '#C9A571', hakama: '#4A3A2A', obi: '#C9893A', accent: '#C9893A', hairStyle: 'spiky', mustache: '#1E1714', stubble: true};
+export const BANDIT_BARE: Look = {...BANDIT, bare: true, name: 'BANDIT (no pants)'};
+export const COURIER: Look = {...base, name: 'COURIER', kimono: '#3A5A7A', inner: '#F6F1E6', hakama: '#2A3A4A', obi: '#C9A03A', accent: '#C9A03A', hairStyle: 'cap', hat: '#C9A03A'};
+export const ARCHER: Look = {...base, name: 'ARCHER', kimono: '#26304D', inner: '#F6F1E6', hakama: '#1F2640', obi: '#8A8F98', accent: '#26304D', hairStyle: 'cap', hat: '#26304D'};
+export const kat = (x = 292, y = 440, o: any = {}) => <Katana x={x} y={y} {...o} />;
+export {Bow, Tray, Letter};
