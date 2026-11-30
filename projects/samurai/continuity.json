@@ -1,0 +1,131 @@
+{
+ "chars": [],
+ "props": [
+  {
+   "f": 438,
+   "t": 14.6,
+   "what": "appears",
+   "d": "group #f6f1e6 @-3.2,1.0,-1.1"
+  },
+  {
+   "f": 797,
+   "t": 26.57,
+   "what": "appears",
+   "d": "group #dfe6ee @6.2,0.1,0.7"
+  },
+  {
+   "f": 824,
+   "t": 27.47,
+   "what": "appears",
+   "d": "group #2e2a33 @5.0,0.1,0.7"
+  },
+  {
+   "f": 912,
+   "t": 30.4,
+   "what": "disappears",
+   "d": "group #2e2a33 @5.0,0.1,0.7"
+  },
+  {
+   "f": 927,
+   "t": 30.9,
+   "what": "disappears",
+   "d": "group #dfe6ee @6.2,0.1,0.7"
+  },
+  {
+   "f": 1101,
+   "t": 36.7,
+   "what": "appears",
+   "d": "group #dfe6ee @9.2,1.0,-2.0"
+  },
+  {
+   "f": 1101,
+   "t": 36.7,
+   "what": "appears",
+   "d": "group #dfe6ee @9.2,1.0,-2.0"
+  },
+  {
+   "f": 1107,
+   "t": 36.9,
+   "what": "disappears",
+   "d": "group #8a5a32 @9.6,1.1,-1.9"
+  },
+  {
+   "f": 1140,
+   "t": 38,
+   "what": "disappears",
+   "d": "group #dfe6ee @9.2,1.0,-2.0"
+  },
+  {
+   "f": 1140,
+   "t": 38,
+   "what": "disappears",
+   "d": "group #dfe6ee @9.2,1.0,-2.0"
+  },
+  {
+   "f": 1140,
+   "t": 38,
+   "what": "appears",
+   "d": "group #dfe6ee @9.2,1.0,-2.0"
+  },
+  {
+   "f": 1143,
+   "t": 38.1,
+   "what": "appears",
+   "d": "group #8a5a32 @9.6,1.1,-1.9"
+  },
+  {
+   "f": 1204,
+   "t": 40.13,
+   "what": "disappears",
+   "d": "group #dfe6ee @9.2,1.0,-2.0"
+  },
+  {
+   "f": 1275,
+   "t": 42.5,
+   "what": "appears",
+   "d": "group #6a4a32 @12.6,0.0,0.5"
+  },
+  {
+   "f": 1277,
+   "t": 42.57,
+   "what": "appears",
+   "d": "group #3b3f52 @13.2,0.0,0.8"
+  },
+  {
+   "f": 1279,
+   "t": 42.63,
+   "what": "appears",
+   "d": "group #5a6a4a @13.7,0.0,1.1"
+  },
+  {
+   "f": 1281,
+   "t": 42.7,
+   "what": "appears",
+   "d": "group #7a3a3a @14.3,0.0,0.5"
+  },
+  {
+   "f": 1283,
+   "t": 42.77,
+   "what": "appears",
+   "d": "group #4a4a5a @14.8,0.0,0.8"
+  },
+  {
+   "f": 1284,
+   "t": 42.8,
+   "what": "appears",
+   "d": "group #8a7a4a @15.3,0.0,1.1"
+  },
+  {
+   "f": 1764,
+   "t": 58.8,
+   "what": "appears",
+   "d": "group #dfe6ee @3.8,0.1,0.2"
+  },
+  {
+   "f": 1842,
+   "t": 61.4,
+   "what": "appears",
+   "d": "group #dfe6ee @4.5,0.1,0.9"
+  }
+ ]
+}
