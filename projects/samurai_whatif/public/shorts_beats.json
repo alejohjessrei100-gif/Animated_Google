@@ -52,7 +52,7 @@
     },
     {
      "t": 3.3,
-     "id": 579,
+     "id": "heartbeat",
      "label": "heartbeat"
     }
    ]
@@ -103,7 +103,7 @@
    "sfx": [
     {
      "t": 6.2,
-     "id": 579,
+     "id": "heartbeat",
      "label": "heartbeat"
     },
     {
