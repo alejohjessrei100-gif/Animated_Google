@@ -3,10 +3,13 @@ import {Composition} from 'remotion';
 import {CharacterSheet, CastSheet, EnvSheet} from './Sheet';
 import * as C from './cast';
 import {Katana, Bow, Tray, Letter} from './rig';
+import {Main, TOTAL} from './Main';
 const K = (x: number, y: number, o: any = {}) => <Katana x={x} y={y} {...o} />;
 const cs = (id: string, comp: React.FC) => <Composition key={id} id={id} width={1920} height={1080} fps={30} durationInFrames={1} component={comp} />;
 export const Root: React.FC = () => (
   <>
+    <Composition id="Main" width={1080} height={1920} fps={30} durationInFrames={TOTAL} component={Main} />
+    <Composition id="Preview30s" width={1080} height={1920} fps={30} durationInFrames={900} component={Main} />
     {cs('SheetHero', () => <CharacterSheet title="You — the samurai's son" role="signature: red headband + sword with a red cord + gold tooth" baby={C.HERO_BABY} vers={[
       {label: 'KID (12)', look: C.HERO_KID, views: [{yaw: 0, hand: 'grip', item: K(262, 436, {rot: 8, len: 170, broken: true})}, {yaw: 0.55, expr: 'determined', hand: 'grip', item: K(250, 436, {rot: 8, len: 170, broken: true})}, {yaw: 1, hand: 'grip', item: K(238, 436, {rot: 8, len: 170, broken: true})}]},
       {label: 'ADULT BLACKSMITH (burned, bandaged hands)', look: C.HERO, views: [{yaw: 0, hand: 'grip', item: K(302, 440, {rot: 6, len: 340})}, {yaw: 0.55, expr: 'determined', hand: 'grip', item: K(286, 440, {rot: 6, len: 340})}, {yaw: 1, hand: 'grip', item: K(250, 440, {rot: 6, len: 340})}]}]} />)}

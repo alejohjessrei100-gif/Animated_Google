@@ -9,7 +9,7 @@ export const Pill: React.FC<{text: string; sub?: string; x: number; y: number; r
   </div>
 );
 const Swatch: React.FC<{c: string; l: string}> = ({c, l}) => (<div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: 86}}><div style={{width: 44, height: 44, borderRadius: 22, background: c, border: `3px solid ${INK}`}} /><div style={{fontFamily: 'monospace', fontSize: 14, color: INK, marginTop: 4}}>{c.toUpperCase()}</div><div style={{fontFamily: F, fontSize: 12, color: '#5a524a'}}>{l}</div></div>);
-export type View = {yaw: number; expr?: Expr; lab: string; hand?: HandPose; handL?: HandPose; item?: React.ReactNode};
+export type View = {yaw: number; expr?: Expr; lab?: string; hand?: HandPose; handL?: HandPose; item?: React.ReactNode};
 export type Ver = {label: string; look: Look; views: View[]; h?: number; exprs?: Expr[]};
 const EXPR: Expr[] = ['neutral', 'happy', 'angry', 'sad', 'shocked', 'determined'];
 const half = (v: Ver, x0: number) => {

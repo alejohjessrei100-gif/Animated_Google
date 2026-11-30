@@ -90,12 +90,12 @@ const ForgeNear: React.FC<{ t: Tone }> = ({ t }) => { const d = t === 'day'; ret
 </svg>); };
 const ForgeFg: React.FC<{ t: Tone }> = ({ t }) => (<svg width={W} height={H}><line x1={1740} y1={0} x2={1740} y2={320} stroke={INK} strokeWidth={8} /><path d="M1690,320 L1790,320 L1770,520 L1710,520 Z" fill="#5E6670" stroke={INK} strokeWidth={6} /><g>{Array.from({ length: 14 }).map((_, i) => <circle key={i} cx={1860 - (i % 5) * 36} cy={1020 - Math.floor(i / 5) * 30} r={24} fill="#2A2630" stroke={INK} strokeWidth={4} />)}</g><rect x={0} y={0} width={110} height={1080} fill="#4A3022" opacity={0.9} /></svg>);
 
-const SETS: Record<string, Record<Layer, React.FC<{ t: Tone }>>> = {
+export const SETS: Record<string, Record<Layer, React.FC<{ t: Tone }>>> = {
   hall: { far: HallFar, mid: HallMid, near: HallNear, fg: HallFg },
   gate: { far: GateFar, mid: GateMid, near: GateNear, fg: GateFg },
   forge: { far: ForgeFar, mid: ForgeMid, near: ForgeNear, fg: ForgeFg },
 };
-const BLUR: Record<Layer, number> = { far: 16, mid: 11, near: 0, fg: 12 };
+export const BLUR: Record<Layer, number> = { far: 16, mid: 11, near: 0, fg: 12 };
 export const Env: React.FC<{ kind: 'hall' | 'gate' | 'forge'; tone: Tone; only?: Layer[]; blur?: boolean }> = ({ kind, tone, only, blur = true }) => (
   <div style={{ position: 'relative', width: W, height: H, overflow: 'hidden', background: '#000' }}>
     {(['far', 'mid', 'near', 'fg'] as Layer[]).filter((l) => !only || only.includes(l)).map((l) => { const C = SETS[kind][l]; return (<div key={l} style={{ position: 'absolute', inset: 0, filter: blur && BLUR[l] ? `blur(${BLUR[l]}px)` : undefined }}><C t={tone} /></div>); })}
