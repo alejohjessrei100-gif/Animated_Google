@@ -75,12 +75,12 @@
     },
     {
      "t": 4.45,
-     "id": 2876,
+     "id": "hammer",
      "label": "hammer hit"
     },
     {
      "t": 4.85,
-     "id": 2876,
+     "id": "hammer",
      "label": "hammer hit"
     },
     {
@@ -472,17 +472,17 @@
    "sfx": [
     {
      "t": 37.3,
-     "id": 2876,
+     "id": "hammer",
      "label": "hammer hit"
     },
     {
      "t": 37.55,
-     "id": 2876,
+     "id": "hammer",
      "label": "hammer hit"
     },
     {
      "t": 37.8,
-     "id": 2876,
+     "id": "hammer",
      "label": "hammer hit"
     }
    ]
