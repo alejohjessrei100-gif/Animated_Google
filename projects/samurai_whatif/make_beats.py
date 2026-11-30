@@ -41,6 +41,15 @@ S=[
 (62.50,63.60,'road','He takes your hand. Close-up of the two clasped hands.','hold','none',[(63.00,1999,'soft resolve')]),
 (63.60,64.80,'hall, folding screen','Pull back to the folding screen: the third panel now shows two clasped hands. Cut to the first frame (loop).','pull-back, loop to frame 0','LARGE: question caption',[(64.20,492,'low drone')]),
 ]
+MAP={'low drone':'drone','snap impact':'snap','blade crack':'crack','heartbeat':'heartbeat','sparks':'sparks','hammer hit':'hammer','blade lifted':'shing','reveal hit':'hit','tape rewind (stand-in)':'rewind','music-box tone':'musicbox','hook click':'click','soft pop':'pop','pill pop':'bloop','sword lifted off hook':'shing_small','bubble thud':'thud','tap':'tap','stamp thud':'stamp','match-cut hit':'hit','gate crash':'gatecrash','collapse':'fall','pieces grabbed':'clink','run whoosh':1490,'page chime':'pagechime','furnace lights':'furnace','hiss (stand-in)':'hiss','clench':'clench','footsteps':'steps','slash whoosh':'slash','laugh':395,'boing':'boing','bell':'bell','seal pop':'sealpop','gate slam':'gateslam','door close':None,'bow draw':'bowdraw','answer hit':'hit','landing':'landing','memory flash':'memory','lunge whoosh':1491,'soft resolve':'resolve'}
+RENAME={'tape rewind (stand-in)':'tape rewind','hiss (stand-in)':'steam hiss'}
+def fix(sfx):
+    out=[]
+    for t,i,l in sfx:
+        n=MAP.get(l,i)
+        if n is None: continue
+        out.append((t,n,RENAME.get(l,l)))
+    return out
 def caps():
     out=[];i=0
     clean=lambda s:re.sub(r'[,.?!]$','',s)
@@ -54,13 +63,18 @@ C=caps()
 def line(a,b): return ' '.join(w[0] for w in W if a-0.01<=w[1]<b)
 shots=[]
 for k,(a,b,loc,act,cam,ov,sfx) in enumerate(S):
-    shots.append({'n':k+1,'t0':a,'t1':b,'dur':round(b-a,2),'line':line(a,b),'loc':loc,'action':act,'camera':cam,'overlay':ov,'sfx':[{'t':t,'id':i,'label':l} for t,i,l in sfx]})
+    shots.append({'n':k+1,'t0':a,'t1':b,'dur':round(b-a,2),'line':line(a,b),'loc':loc,'action':act,'camera':cam,'overlay':ov,'sfx':[{'t':t,'id':i,'label':l,'src':('mixkit' if isinstance(i,int) else 'synth')} for t,i,l in fix(sfx)]})
 json.dump({'size':[1080,1920],'fps':30,'safe':{'top':250,'bottom':420,'right':150,'caption_y':1290},'shots':shots,'captions':C},open('public/shorts_beats.json','w'),indent=1)
 open('src/beats.ts','w').write('export const BEATS = '+json.dumps({'shots':shots,'captions':C})+' as const;\n')
 md=['# Beat sheet: What If You Were Born as a Samurai\'s Son (Short, 1080x1920, 64.7 s)\n','Safe zones: nothing important in the top 250 px, bottom 420 px or right 150 px. Captions sit at y = 1290.\n','| # | Time | Narration | Visual | Camera | Overlay (one large at a time) |','|---|---|---|---|---|---|']
 for s in shots: md.append('| %d | %.2f-%.2f | %s | %s (%s) | %s | %s |'%(s['n'],s['t0'],s['t1'],s['line'],s['action'],s['loc'],s['camera'],s['overlay']))
 open('BEATS.md','w').write('\n'.join(md)+'\n')
-used=sorted({x['id'] for s in shots for x in s['sfx']})
-for i in used: shutil.copy('../../assets/sfx/%d.mp3'%i,'sfxpage/sfx/%d.mp3'%i)
+import os
+used=sorted({x['id'] for s in shots for x in s['sfx']},key=str)
+for f in os.listdir('sfxpage/sfx'): os.remove('sfxpage/sfx/'+f)
+for i in used:
+    if isinstance(i,int): shutil.copy('../../assets/sfx/%d.mp3'%i,'sfxpage/sfx/%d.mp3'%i)
+    else:
+        shutil.copy('synth/out/%s.mp3'%i,'sfxpage/sfx/%s.mp3'%i); shutil.copy('synth/out/%s.mp3'%i,'../../assets/sfx/%s.mp3'%i)
 print(len(shots),'shots, avg %.2f s; longest %.2f; %d sfx cues, %d files; %d captions'%(64.8/len(shots),max(s['dur'] for s in shots),sum(len(s['sfx']) for s in shots),len(used),len(C)))
 print([s['dur'] for s in shots if s['dur']>2.3])

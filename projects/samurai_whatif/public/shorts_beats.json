@@ -24,8 +24,9 @@
    "sfx": [
     {
      "t": 0.0,
-     "id": 492,
-     "label": "low drone"
+     "id": "drone",
+     "label": "low drone",
+     "src": "synth"
     }
    ]
   },
@@ -42,18 +43,21 @@
    "sfx": [
     {
      "t": 2.78,
-     "id": 2182,
-     "label": "snap impact"
+     "id": "snap",
+     "label": "snap impact",
+     "src": "synth"
     },
     {
      "t": 2.82,
-     "id": 2980,
-     "label": "blade crack"
+     "id": "crack",
+     "label": "blade crack",
+     "src": "synth"
     },
     {
      "t": 3.3,
      "id": "heartbeat",
-     "label": "heartbeat"
+     "label": "heartbeat",
+     "src": "synth"
     }
    ]
   },
@@ -70,23 +74,27 @@
    "sfx": [
     {
      "t": 4.2,
-     "id": 2073,
-     "label": "sparks"
+     "id": "sparks",
+     "label": "sparks",
+     "src": "synth"
     },
     {
      "t": 4.45,
      "id": "hammer",
-     "label": "hammer hit"
+     "label": "hammer hit",
+     "src": "synth"
     },
     {
      "t": 4.85,
      "id": "hammer",
-     "label": "hammer hit"
+     "label": "hammer hit",
+     "src": "synth"
     },
     {
      "t": 5.2,
-     "id": 2358,
-     "label": "blade lifted"
+     "id": "shing",
+     "label": "blade lifted",
+     "src": "synth"
     }
    ]
   },
@@ -104,12 +112,14 @@
     {
      "t": 6.2,
      "id": "heartbeat",
-     "label": "heartbeat"
+     "label": "heartbeat",
+     "src": "synth"
     },
     {
      "t": 7.5,
-     "id": 2182,
-     "label": "reveal hit"
+     "id": "hit",
+     "label": "reveal hit",
+     "src": "synth"
     }
    ]
   },
@@ -126,18 +136,21 @@
    "sfx": [
     {
      "t": 8.6,
-     "id": 1490,
-     "label": "tape rewind (stand-in)"
+     "id": "rewind",
+     "label": "tape rewind",
+     "src": "synth"
     },
     {
      "t": 8.85,
-     "id": 1490,
-     "label": "tape rewind (stand-in)"
+     "id": "rewind",
+     "label": "tape rewind",
+     "src": "synth"
     },
     {
      "t": 9.1,
-     "id": 1490,
-     "label": "tape rewind (stand-in)"
+     "id": "rewind",
+     "label": "tape rewind",
+     "src": "synth"
     }
    ]
   },
@@ -154,8 +167,9 @@
    "sfx": [
     {
      "t": 9.7,
-     "id": 2073,
-     "label": "music-box tone"
+     "id": "musicbox",
+     "label": "music-box tone",
+     "src": "synth"
     }
    ]
   },
@@ -172,8 +186,9 @@
    "sfx": [
     {
      "t": 10.8,
-     "id": 1808,
-     "label": "hook click"
+     "id": "click",
+     "label": "hook click",
+     "src": "synth"
     }
    ]
   },
@@ -190,8 +205,9 @@
    "sfx": [
     {
      "t": 12.2,
-     "id": 2350,
-     "label": "soft pop"
+     "id": "pop",
+     "label": "soft pop",
+     "src": "synth"
     }
    ]
   },
@@ -208,13 +224,15 @@
    "sfx": [
     {
      "t": 13.9,
-     "id": 2358,
-     "label": "pill pop"
+     "id": "bloop",
+     "label": "pill pop",
+     "src": "synth"
     },
     {
      "t": 14.8,
-     "id": 2358,
-     "label": "pill pop"
+     "id": "bloop",
+     "label": "pill pop",
+     "src": "synth"
     }
    ]
   },
@@ -231,13 +249,15 @@
    "sfx": [
     {
      "t": 15.9,
-     "id": 2358,
-     "label": "pill pop"
+     "id": "bloop",
+     "label": "pill pop",
+     "src": "synth"
     },
     {
      "t": 16.4,
-     "id": 2876,
-     "label": "sword lifted off hook"
+     "id": "shing_small",
+     "label": "sword lifted off hook",
+     "src": "synth"
     }
    ]
   },
@@ -254,8 +274,9 @@
    "sfx": [
     {
      "t": 18.1,
-     "id": 2876,
-     "label": "bubble thud"
+     "id": "thud",
+     "label": "bubble thud",
+     "src": "synth"
     }
    ]
   },
@@ -272,13 +293,15 @@
    "sfx": [
     {
      "t": 21.28,
-     "id": 2876,
-     "label": "tap"
+     "id": "tap",
+     "label": "tap",
+     "src": "synth"
     },
     {
      "t": 21.68,
-     "id": 2876,
-     "label": "tap"
+     "id": "tap",
+     "label": "tap",
+     "src": "synth"
     }
    ]
   },
@@ -295,8 +318,9 @@
    "sfx": [
     {
      "t": 22.9,
-     "id": 2980,
-     "label": "stamp thud"
+     "id": "stamp",
+     "label": "stamp thud",
+     "src": "synth"
     }
    ]
   },
@@ -313,8 +337,9 @@
    "sfx": [
     {
      "t": 23.42,
-     "id": 2182,
-     "label": "match-cut hit"
+     "id": "hit",
+     "label": "match-cut hit",
+     "src": "synth"
     }
    ]
   },
@@ -331,8 +356,9 @@
    "sfx": [
     {
      "t": 24.9,
-     "id": 2980,
-     "label": "gate crash"
+     "id": "gatecrash",
+     "label": "gate crash",
+     "src": "synth"
     }
    ]
   },
@@ -349,18 +375,21 @@
    "sfx": [
     {
      "t": 26.56,
-     "id": 2182,
-     "label": "snap impact"
+     "id": "snap",
+     "label": "snap impact",
+     "src": "synth"
     },
     {
      "t": 26.6,
-     "id": 2980,
-     "label": "blade crack"
+     "id": "crack",
+     "label": "blade crack",
+     "src": "synth"
     },
     {
      "t": 27.46,
-     "id": 2958,
-     "label": "collapse"
+     "id": "fall",
+     "label": "collapse",
+     "src": "synth"
     }
    ]
   },
@@ -377,8 +406,9 @@
    "sfx": [
     {
      "t": 28.8,
-     "id": 2876,
-     "label": "bubble thud"
+     "id": "thud",
+     "label": "bubble thud",
+     "src": "synth"
     }
    ]
   },
@@ -395,13 +425,15 @@
    "sfx": [
     {
      "t": 30.5,
-     "id": 2350,
-     "label": "pieces grabbed"
+     "id": "clink",
+     "label": "pieces grabbed",
+     "src": "synth"
     },
     {
      "t": 31.0,
      "id": 1490,
-     "label": "run whoosh"
+     "label": "run whoosh",
+     "src": "mixkit"
     }
    ]
   },
@@ -418,8 +450,9 @@
    "sfx": [
     {
      "t": 32.3,
-     "id": 1368,
-     "label": "page chime"
+     "id": "pagechime",
+     "label": "page chime",
+     "src": "synth"
     }
    ]
   },
@@ -436,8 +469,9 @@
    "sfx": [
     {
      "t": 34.5,
-     "id": 492,
-     "label": "low drone"
+     "id": "drone",
+     "label": "low drone",
+     "src": "synth"
     }
    ]
   },
@@ -454,8 +488,9 @@
    "sfx": [
     {
      "t": 35.5,
-     "id": 1808,
-     "label": "furnace lights"
+     "id": "furnace",
+     "label": "furnace lights",
+     "src": "synth"
     }
    ]
   },
@@ -473,17 +508,20 @@
     {
      "t": 37.3,
      "id": "hammer",
-     "label": "hammer hit"
+     "label": "hammer hit",
+     "src": "synth"
     },
     {
      "t": 37.55,
      "id": "hammer",
-     "label": "hammer hit"
+     "label": "hammer hit",
+     "src": "synth"
     },
     {
      "t": 37.8,
      "id": "hammer",
-     "label": "hammer hit"
+     "label": "hammer hit",
+     "src": "synth"
     }
    ]
   },
@@ -500,13 +538,15 @@
    "sfx": [
     {
      "t": 38.14,
-     "id": 1198,
-     "label": "hiss (stand-in)"
+     "id": "hiss",
+     "label": "steam hiss",
+     "src": "synth"
     },
     {
      "t": 39.6,
-     "id": 2150,
-     "label": "clench"
+     "id": "clench",
+     "label": "clench",
+     "src": "synth"
     }
    ]
   },
@@ -523,8 +563,9 @@
    "sfx": [
     {
      "t": 41.1,
-     "id": 2150,
-     "label": "footsteps"
+     "id": "steps",
+     "label": "footsteps",
+     "src": "synth"
     }
    ]
   },
@@ -541,18 +582,21 @@
    "sfx": [
     {
      "t": 42.3,
-     "id": 1490,
-     "label": "slash whoosh"
+     "id": "slash",
+     "label": "slash whoosh",
+     "src": "synth"
     },
     {
      "t": 42.7,
      "id": 395,
-     "label": "laugh"
+     "label": "laugh",
+     "src": "mixkit"
     },
     {
      "t": 42.9,
-     "id": 744,
-     "label": "boing"
+     "id": "boing",
+     "label": "boing",
+     "src": "synth"
     }
    ]
   },
@@ -569,8 +613,9 @@
    "sfx": [
     {
      "t": 43.9,
-     "id": 1368,
-     "label": "bell"
+     "id": "bell",
+     "label": "bell",
+     "src": "synth"
     }
    ]
   },
@@ -587,8 +632,9 @@
    "sfx": [
     {
      "t": 45.3,
-     "id": 2358,
-     "label": "seal pop"
+     "id": "sealpop",
+     "label": "seal pop",
+     "src": "synth"
     }
    ]
   },
@@ -605,13 +651,9 @@
    "sfx": [
     {
      "t": 49.32,
-     "id": 2980,
-     "label": "gate slam"
-    },
-    {
-     "t": 49.35,
-     "id": 201,
-     "label": "door close"
+     "id": "gateslam",
+     "label": "gate slam",
+     "src": "synth"
     }
    ]
   },
@@ -628,13 +670,15 @@
    "sfx": [
     {
      "t": 50.5,
-     "id": 2358,
-     "label": "bow draw"
+     "id": "bowdraw",
+     "label": "bow draw",
+     "src": "synth"
     },
     {
      "t": 50.6,
-     "id": 2358,
-     "label": "bow draw"
+     "id": "bowdraw",
+     "label": "bow draw",
+     "src": "synth"
     }
    ]
   },
@@ -651,8 +695,9 @@
    "sfx": [
     {
      "t": 51.7,
-     "id": 492,
-     "label": "low drone"
+     "id": "drone",
+     "label": "low drone",
+     "src": "synth"
     }
    ]
   },
@@ -669,13 +714,15 @@
    "sfx": [
     {
      "t": 53.2,
-     "id": 2182,
-     "label": "answer hit"
+     "id": "hit",
+     "label": "answer hit",
+     "src": "synth"
     },
     {
      "t": 54.4,
-     "id": 2150,
-     "label": "landing"
+     "id": "landing",
+     "label": "landing",
+     "src": "synth"
     }
    ]
   },
@@ -692,13 +739,15 @@
    "sfx": [
     {
      "t": 55.4,
-     "id": 2876,
-     "label": "tap"
+     "id": "tap",
+     "label": "tap",
+     "src": "synth"
     },
     {
      "t": 55.82,
-     "id": 2876,
-     "label": "tap"
+     "id": "tap",
+     "label": "tap",
+     "src": "synth"
     }
    ]
   },
@@ -715,8 +764,9 @@
    "sfx": [
     {
      "t": 56.5,
-     "id": 2073,
-     "label": "memory flash"
+     "id": "memory",
+     "label": "memory flash",
+     "src": "synth"
     }
    ]
   },
@@ -734,7 +784,8 @@
     {
      "t": 57.34,
      "id": 1491,
-     "label": "lunge whoosh"
+     "label": "lunge whoosh",
+     "src": "mixkit"
     }
    ]
   },
@@ -751,13 +802,15 @@
    "sfx": [
     {
      "t": 58.8,
-     "id": 2182,
-     "label": "snap impact"
+     "id": "snap",
+     "label": "snap impact",
+     "src": "synth"
     },
     {
      "t": 58.85,
-     "id": 2980,
-     "label": "blade crack"
+     "id": "crack",
+     "label": "blade crack",
+     "src": "synth"
     }
    ]
   },
@@ -786,8 +839,9 @@
    "sfx": [
     {
      "t": 63.0,
-     "id": 1999,
-     "label": "soft resolve"
+     "id": "resolve",
+     "label": "soft resolve",
+     "src": "synth"
     }
    ]
   },
@@ -804,8 +858,9 @@
    "sfx": [
     {
      "t": 64.2,
-     "id": 492,
-     "label": "low drone"
+     "id": "drone",
+     "label": "low drone",
+     "src": "synth"
     }
    ]
   }
